@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-11-28T18:13:03.540Z",
+  "geradoEm": "2026-11-29T09:13:03.565Z",
   "fontes": [
     {
       "fonte": "agecom",
@@ -7,9 +7,9 @@
       "modo": "arquivo",
       "completa": false,
       "erro": null,
-      "ultimoSucesso": "2026-11-28T18:13:03.540Z",
-      "totalNoFeed": 59,
-      "selecionados": 16,
+      "ultimoSucesso": "2026-11-29T09:13:03.565Z",
+      "totalNoFeed": 60,
+      "selecionados": 17,
       "ignorados": {
         "ja-passou": 43
       },
@@ -21,7 +21,7 @@
       "modo": "arquivo",
       "completa": false,
       "erro": null,
-      "ultimoSucesso": "2026-11-28T18:13:03.540Z",
+      "ultimoSucesso": "2026-11-29T09:13:03.565Z",
       "totalNoFeed": 15,
       "selecionados": 1,
       "ignorados": {
@@ -344,6 +344,26 @@
         "escola de arte"
       ],
       "category": "cultura",
+      "is_free": null,
+      "is_all_day": true
+    },
+    {
+      "source_id": "agecom:291727",
+      "name": "Encontro Latino-Americano de Análise de Redes Sociais",
+      "start_date": "2026-12-14T03:00:00.000Z",
+      "end_date": "2026-12-15T02:59:59.000Z",
+      "location": "Auditório do EFI",
+      "campus": "florianopolis",
+      "image_url": "https://noticias.ufsc.br/files/2026/05/cropped-RLARS2026.png",
+      "ticket_url": null,
+      "info_url": "https://noticias.ufsc.br/event/encontro-latino-americano-de-analise-de-redes-sociais/",
+      "description": "O 8º Encontro Latino-Americano de Análise de Redes Sociais será realizado de 14 a 18 de dezembro de 2026, no Auditório do EFI, no Campus da Trindade, com organização do Grupo de Pesquisa Lemme Lab da Universidade Federal de Santa Catarina.\n\nO tema do evento é Os Desafios da Ars diante da Inteligência Artificial, dos Algoritmos e da Intolerância. Haverá sessões em que os participantes poderão apresentar, discutir e trocar experiências sobre seus trabalhos atuais. A programação, os conferencistas e detalhes sobre inscrição e submissão de trabalhos estão disponíveis no site.\n\nO Lemme Lab é um grupo de pesquisa vinculado ao curso de Design, ao Programa de Pós-graduação em Design (Pós-Design) e ao Programa de Pós Graduação em Engenharia, Gestão e Mídia do Conhecimento (PPGEGC) da Universidade Federal\n\nde Santa Catarina (UFSC). O foco é a pesquisa científica interdisciplinar aplicada à inovação, à gestão e às mídias por meio do design.",
+      "tags": [
+        "encontro",
+        "encontro latino-americano de análise de redes sociais",
+        "lemme lab"
+      ],
+      "category": "academico",
       "is_free": null,
       "is_all_day": true
     },
