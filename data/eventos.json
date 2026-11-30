@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-11-30T09:13:04.087Z",
+  "geradoEm": "2026-11-30T18:13:03.104Z",
   "fontes": [
     {
       "fonte": "agecom",
@@ -7,11 +7,11 @@
       "modo": "arquivo",
       "completa": false,
       "erro": null,
-      "ultimoSucesso": "2026-11-30T09:13:04.087Z",
+      "ultimoSucesso": "2026-11-30T18:13:03.104Z",
       "totalNoFeed": 60,
-      "selecionados": 16,
+      "selecionados": 18,
       "ignorados": {
-        "ja-passou": 44
+        "ja-passou": 42
       },
       "erros": []
     },
@@ -21,7 +21,7 @@
       "modo": "arquivo",
       "completa": false,
       "erro": null,
-      "ultimoSucesso": "2026-11-30T09:13:04.087Z",
+      "ultimoSucesso": "2026-11-30T18:13:03.104Z",
       "totalNoFeed": 15,
       "selecionados": 1,
       "ignorados": {
@@ -120,7 +120,7 @@
       "end_date": "2026-12-01T19:00:00.000Z",
       "location": "Auditório do Espaço Físico Integrado (EFI)",
       "campus": "florianopolis",
-      "image_url": "https://noticias.ufsc.br/files/2026/11/palestra_benjamin_meier-768x1086.png",
+      "image_url": "https://noticias.ufsc.br/files/2026/11/CartazBen.png",
       "ticket_url": null,
       "info_url": "https://noticias.ufsc.br/event/palestra-a-saude-como-direito-humano-em-tempos-incertos/",
       "description": "A Cátedra Unesco de Bioética e Saúde Coletiva da Universidade Federal de Santa Catarina (UFSC) e os programas de Pós-Graduação em Saúde Coletiva, Filosofia e Interdisciplinar em Ciências Humanas promovem em 1° de dezembro a palestra internacional Ensuring health as a human right in uncertain times (A saúde como direito humano em tempos incertos), com Benjamin Mason Meier. O ministrante é professor de políticas de saúde global na University of North Carolina at Chaper Hill, nos Estados Unidos, e visita a UFSC com bolsa Fulbright.\n\nA pesquisa de Meier dedica-se à governança da saúde global, à relação entre saúde e direitos humanos e ao direito sanitário global, articulando direito internacional, políticas públicas e saúde global. Entre os temas que ele estuda estão a covid-19, o HIV/aids, a água e o saneamento, o controle do tabaco e a saúde de mulheres e crianças. Seu site destaca, entre as publicações de referência, Human Rights in Global Health: Rights-Based Governance for a Globalizing World, Foundations of Global Health & Human Rights e Global Health Law & Policy: Ensuring Justice for a Healthier World.\n\nNa palestra, o professor discutirá como assegurar a saúde como direito humano em um cenário internacional de incertezas, tema de interesse para estudantes, docentes, pesquisadores e profissionais da saúde coletiva, da bioética, da filosofia, do direito e das ciências humanas.\n\nO evento será das 14h às 16h, no Auditório do Espaço Físico Integrado (EFI), no campus Trindade. A palestra será proferida em inglês, com tradução consecutiva para o português.\n\nMais informações sobre o palestrante: https://www.benjaminmasonmeier.com\n\nMais informações: http://ppgsc.paginas.ufsc.br/?p=14409",
@@ -174,6 +174,46 @@
         "seminário de confiabilidade informacional"
       ],
       "category": "palestra",
+      "is_free": true,
+      "is_all_day": false
+    },
+    {
+      "source_id": "agecom:299058",
+      "name": "Mostra de talentos: Festival Teatral",
+      "start_date": "2026-12-03T22:00:00.000Z",
+      "end_date": "2026-12-03T22:15:00.000Z",
+      "location": "Teatro Carmen Fossari",
+      "campus": "florianopolis",
+      "image_url": "https://noticias.ufsc.br/files/2026/11/Cartaz-ANE-03-12_compressed_page-0001-768x1085.jpg",
+      "ticket_url": null,
+      "info_url": "https://noticias.ufsc.br/event/mostra-de-talentos-festival-teatral/",
+      "description": "O Projeto Sociocultural Arte nas Escolas leva aos palcos de Florianópolis o resultado do trabalho desenvolvido com alunos nas aulas de teatro. A mostra de talentos – Festival Teatral acontece no dia 3 de dezembro, quinta-feira, a partir das 19h, no Teatro Carmen Fossari (UFSC), com entrada gratuita. Na programação da noite, três espetáculos se sucedem: A Escola do Fundo do Mar, às 19h; Peter Pan, às 19h45; e Coraline, às 20h45. Os ingressos são gratuitos e devem ser retirados diretamente com a secretaria do projeto.",
+      "tags": [
+        "teatro",
+        "arte e esporte (secarte)",
+        "teatro carmen fossari"
+      ],
+      "category": "cultura",
+      "is_free": true,
+      "is_all_day": false
+    },
+    {
+      "source_id": "agecom:299060",
+      "name": "Roda de Choro",
+      "start_date": "2026-12-04T21:00:00.000Z",
+      "end_date": "2026-12-04T21:15:00.000Z",
+      "location": "Igrejinha da UFSC",
+      "campus": "florianopolis",
+      "image_url": "https://noticias.ufsc.br/files/2026/11/Roda-de-Choro-UFSC-2026____-819x1024.jpg",
+      "ticket_url": null,
+      "info_url": "https://noticias.ufsc.br/event/roda-de-choro/",
+      "description": "Nesta sexta-feira, 4 de dezembro, às 18h, a Igrejinha da Universidade Federal de Santa Catarina (UFSC) recebe mais uma edição da Roda de Choro UFSC. O evento é livre e gratuito, com participação aberta. Para participar, basta trazer um instrumento musical. A iniciativa reúne músicos de diferentes idades, aproximando discentes, docentes e a comunidade externa em um evento gratuito e marcado pela partilha de experiências artísticas. A Roda de Choro fortalece os laços entre as comunidades interna e externa da Universidade Federal de Santa Catarina (UFSC) e entre diferentes gerações.\n\nO evento é uma realização do estudante de Engenharia Elétrica da UFSC Nuran Pereira de Faria Campos e do Instituto Choro Campeche, com apoio do Departamento Artístico Cultural (DAC), vinculado à Secretaria de Cultura e Arte da UFSC (SeCArte).",
+      "tags": [
+        "roda cultural",
+        "departamento artístico-cultural (dac)",
+        "roda de choro ufsc"
+      ],
+      "category": "cultura",
       "is_free": true,
       "is_all_day": false
     },
