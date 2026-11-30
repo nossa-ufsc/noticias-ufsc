@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-11-29T18:13:03.092Z",
+  "geradoEm": "2026-11-30T09:13:04.087Z",
   "fontes": [
     {
       "fonte": "agecom",
@@ -7,11 +7,11 @@
       "modo": "arquivo",
       "completa": false,
       "erro": null,
-      "ultimoSucesso": "2026-11-29T18:13:03.092Z",
+      "ultimoSucesso": "2026-11-30T09:13:04.087Z",
       "totalNoFeed": 60,
-      "selecionados": 17,
+      "selecionados": 16,
       "ignorados": {
-        "ja-passou": 43
+        "ja-passou": 44
       },
       "erros": []
     },
@@ -21,7 +21,7 @@
       "modo": "arquivo",
       "completa": false,
       "erro": null,
-      "ultimoSucesso": "2026-11-29T18:13:03.092Z",
+      "ultimoSucesso": "2026-11-30T09:13:04.087Z",
       "totalNoFeed": 15,
       "selecionados": 1,
       "ignorados": {
@@ -31,22 +31,6 @@
     }
   ],
   "eventos": [
-    {
-      "source_id": "agecom:298577",
-      "name": "Simpósio Multiprofssional CannCiência Saúde Pública",
-      "start_date": "2026-11-28T10:30:00.000Z",
-      "end_date": "2026-11-28T21:00:00.000Z",
-      "location": "Auditório do Centro de Ciências Biológicas",
-      "campus": "florianopolis",
-      "image_url": "https://noticias.ufsc.br/files/2026/11/Simposio-1024x576.png",
-      "ticket_url": null,
-      "info_url": "https://noticias.ufsc.br/event/simposio-multiprofssional-cannciencia-saude-publica/",
-      "description": "O Simpósio Multiprofissional CannCiência Saúde Pública vai reunir profissionais de saúde de diferentes categorias para conhecer o Sistema Endocanabinoide (SEC), sistema orgânico do corpo humano ainda não abordado em cursos de graduação. O evento será das 7h30 às 18h, no dia 28 de novembro, no Auditório do Centro de Ciências Biológicas (CCB).\n\nPodem participar profissionais de saúde vinculados ao Sistema Único de Saúde (SUS) em Santa Catarina. As inscrições são gratuitas e devem ser feitas até 27 de novembro pelo link: https://cannciencia.com/simposio . Terão prioridade na ocupação das vagas os participantes da capacitação Endocanabinologia Saúde Pública, realizada em parceria entre o Dalla Instituto e a UFSC. Profissionais não participantes da capacitação devem enviar o comprovante de inscrição e terão a confirmação ou não da vaga em até 72 horas.\n\nMais informações pelo site https://cannciencia.com/simposio, pelo e-mail: saude.publica@cannciencia.com ou pelo Instagram: @cannciencia",
-      "tags": [],
-      "category": "academico",
-      "is_free": null,
-      "is_all_day": false
-    },
     {
       "source_id": "agecom:298942",
       "name": "XXI Expolouro",
