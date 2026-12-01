@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-01T09:13:04.655Z",
+  "geradoEm": "2026-12-01T18:13:04.075Z",
   "fontes": [
     {
       "fonte": "agecom",
@@ -7,9 +7,9 @@
       "modo": "arquivo",
       "completa": false,
       "erro": null,
-      "ultimoSucesso": "2026-12-01T09:13:04.655Z",
-      "totalNoFeed": 55,
-      "selecionados": 18,
+      "ultimoSucesso": "2026-12-01T18:13:04.075Z",
+      "totalNoFeed": 54,
+      "selecionados": 17,
       "ignorados": {
         "ja-passou": 37
       },
@@ -21,7 +21,7 @@
       "modo": "arquivo",
       "completa": false,
       "erro": null,
-      "ultimoSucesso": "2026-12-01T09:13:04.655Z",
+      "ultimoSucesso": "2026-12-01T18:13:04.075Z",
       "totalNoFeed": 15,
       "selecionados": 1,
       "ignorados": {
@@ -31,25 +31,6 @@
     }
   ],
   "eventos": [
-    {
-      "source_id": "agecom:298942",
-      "name": "XXI Expolouro",
-      "start_date": "2026-11-30T13:00:00.000Z",
-      "end_date": "2026-11-30T15:00:00.000Z",
-      "location": "Bloco A do CTC",
-      "campus": "florianopolis",
-      "image_url": "https://noticias.ufsc.br/files/2013/01/ctc.jpg",
-      "ticket_url": null,
-      "info_url": "https://noticias.ufsc.br/event/xxi-expolouro/",
-      "description": "Centro Tecnológico da UFSC\n\nO Hall do Centro Tecnológico (CTC), da Universidade Federal de Santa Catarina (UFSC), recebe, na próxima segunda-feira, 30 de novembro, a XXI Expolouro – Feira de Exposição dos Projetos dos Calouros de Engenharia de Controle e Automação. A atividade será realizada das 10h às 12h, no Bloco A do CTC, com entrada gratuita e aberta ao público, sem necessidade de inscrição.\n\nO evento reúne trabalhos desenvolvidos pelos estudantes da turma de 2026.2 na disciplina de Introdução à Engenharia de Controle e Automação, oferecida na primeira fase do curso. Nesta edição, serão apresentados nove protótipos físicos que exploram soluções tecnológicas para diferentes necessidades do cotidiano.\n\nEntre os projetos está o AquaSense, sistema automatizado para monitorar problemas nos bebedouros da UFSC; o B8M, uma esfera criada para ensinar inteligência artificial de forma lúdica; e o CalliGuard, uma barreira automatizada para impedir a entrada de saguis pelas janelas. A exposição também contará com o CenCar, sistema embarcado voltado à segurança automotiva; o LibraVoice, aplicativo para smartphones que realiza tradução bidirecional entre português e Língua Brasileira de Sinais (Libras); e o Maestro, dispositivo para passar automaticamente partituras musicais físicas.\n\nOutras iniciativas são o PageFlip, sistema inteligente que permite virar páginas de livros por comando de voz, voltado a pessoas com deficiência; o Smart Traffic Network, uma rede semafórica inteligente; e o SmartWalk, bengala inteligente para pessoas idosas, com recursos de detecção de quedas e localização. Organizada pelos professores Hector Bessa Silveira, Publio Macedo Monteiro Lima e Werner Kraus Junior, do Departamento de Engenharia de Automação e Sistemas (EAS), tem como objetivo aproximar a comunidade acadêmica e a sociedade das possibilidades da Engenharia de Controle e Automação.\n\nA feira é aberta a estudantes, servidores da UFSC, escolas da Grande Florianópolis e demais interessados. Não haverá emissão de certificado.",
-      "tags": [
-        "feira",
-        "centro tecnológico (ctc)"
-      ],
-      "category": "cultura",
-      "is_free": true,
-      "is_all_day": false
-    },
     {
       "source_id": "agecom:299036",
       "name": "Lançamento de software: Lattes Manager",
@@ -153,29 +134,6 @@
       "category": "palestra",
       "is_free": true,
       "is_all_day": true
-    },
-    {
-      "source_id": "agecom:297865",
-      "name": "Seminário de Confiabilidade Informacional 2026: Realidade Sintética, Guerra Informacional e o Futuro do Conhecimento",
-      "start_date": "2026-12-02T13:00:00.000Z",
-      "end_date": "2026-12-03T21:00:00.000Z",
-      "location": "Youtube",
-      "campus": "florianopolis",
-      "image_url": "https://noticias.ufsc.br/files/2026/10/Seminário.png",
-      "ticket_url": null,
-      "info_url": "https://noticias.ufsc.br/event/seminario-de-confiabilidade-informacional-2026-realidade-sintetica-guerra-informacional-e-o-futuro-do-conhecimento/",
-      "description": "O programa Confiabilidade Informacional e Combate à Desinformação no Ambiente Digital (CIDAD), projeto de extensão da Biblioteca Universitária da Universidade Federal de Santa Catarina (BU/UFSC) e da Universidade do Estado de Santa Catarina (UDESC) promove o Seminário de Confiabilidade Informacional 2026: Realidade Sintética, Guerra Informacional e o Futuro do Conhecimento. O evento ocorre nos dias 02 e 03 de dezembro, de forma on-line, no canal do CIDAD no YouTube.\n\nO Seminário contará com quatro mesas: Guerra informacional (02.12, 10h); Bibliotecas, leitura e o futuro do conhecimento (02.12, 14h); Realidade sintética e cognição social (03.12, 10h) e Soberania digital (03.12, 14h). A atividade é gratuita, aberta a todas as pessoas e emite certificados aos ouvintes.\n\nRealidade Sintética e Guerra Informacional\n\nO avanço da inteligência artificial agêntica projeta um cenário em que as interações comunicativas e os fluxos informacionais são cada vez mais atravessados por conteúdos sintéticos, com impactos diretos sobre os processos de construção do conhecimento. Paralelamente, as disputas geopolíticas e a crescente concentração de poder econômico e tecnológico nas mãos das big techs evidenciam um contexto de guerra informacional, no qual a vigilância de dados, a modulação de narrativas e a exploração cognitiva se consolidam como instrumentos estratégicos de controle e poder. Para além dos extermínios populacionais, esse cenário também impõe o risco de uma profunda deterioração epistêmica e científica.\n\nComo atores políticos e econômicos atuam na gestão dos fluxos informacionais? Há caminhos possíveis para superar a cisão democrática? Em que medida a ciência continuará sendo reconhecida como uma instituição legítima de produção do conhecimento? Qual é o papel das bibliotecas e das unidades de organização do conhecimento diante desse cenário? Qual é o futuro dos livros? Que transformações a era generativa promove na percepção da realidade? Quais são as implicações cognitivas da colonização digital? O que pode ser feito para romper com a dependência tecnológica em relação às grandes corporações? Essas são algumas das questões que o seminário pretende colocar em debate.\n\nPara assistir às palestras, acesse o canal do CIDAD no YouTube.\n\nMais informações no Instagram ou pelo e-mail cidad.bu@contato.ufsc.br",
-      "tags": [
-        "seminário",
-        "biblioteca universitária",
-        "cidad",
-        "futuro do conhecimento",
-        "guerra informacional",
-        "seminário de confiabilidade informacional"
-      ],
-      "category": "palestra",
-      "is_free": true,
-      "is_all_day": false
     },
     {
       "source_id": "agecom:299058",
@@ -302,6 +260,27 @@
       "category": "palestra",
       "is_free": true,
       "is_all_day": true
+    },
+    {
+      "source_id": "agecom:299127",
+      "name": "4ª Mostra Catarina Fantástica",
+      "start_date": "2026-12-08T18:00:00.000Z",
+      "end_date": "2026-12-08T23:00:00.000Z",
+      "location": "auditório Elke Hering",
+      "campus": "florianopolis",
+      "image_url": "https://noticias.ufsc.br/files/2026/12/WhatsApp-Image-2026-11-28-at-18.21.27.jpeg",
+      "ticket_url": null,
+      "info_url": "https://noticias.ufsc.br/event/4a-mostra-catarina-fantastica/",
+      "description": "A 4ª Mostra Catarina Fantástica traz ao Campus da Universidade Federal de Santa Catarina (UFSC), no dia 8 de dezembro, uma palestra sobre o cinema irlandês de terror e um minicurso de curadoria de filmes para festivais de cinema independente. As atividades contam com o apoio do curso de Cinema da UFSC e serão realizadas a partir das 15h, de forma gratuita, no auditório Elke Hering da Biblioteca Central (BU/UFSC), em Florianópolis.\n\nA programação recebe presença de Sanio Santos da Silva, professor da Universidade do Estado da Bahia e líder do Grupo de Estudos e Pesquisas sobre Cinema Irlandês Contemporâneo. Silva dedicou sua carreira aos filmes irlandeses e as interfaces entre literatura e cinema. O professor lançou o livro Na raiz de todos os males: terror doméstico no século XXI. A obra dialoga com as investigações sobre as manifestações contemporâneas do horror.\n\nEm sequência, a pesquisadora Yasmine evaristo, de Belo Horizonte (MG), compartilha ideias, experiências e provocações sobre curadoria, representatividade e linguagem do cinema. Na oficina serão abordados o papel da curadoria para além de escolha de filmes; a criação de uma linha curatorial com identidade; critérios de seleção, diversidade, ética e viabilidade, escrita de textos curatoriais e mediação com o público e consultoria sensível e relação com realizadores, públicos e território.\n\nOutras informações no perfil da 4ª Mostra Catarina Fantástica no Instagram.",
+      "tags": [
+        "apresentação",
+        "bu/ufsc",
+        "cinema gratuito",
+        "mostra catarina fantástica"
+      ],
+      "category": "cultura",
+      "is_free": true,
+      "is_all_day": false
     },
     {
       "source_id": "agecom:297360",
