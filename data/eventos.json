@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-02T09:13:03.434Z",
+  "geradoEm": "2026-12-02T18:13:03.662Z",
   "fontes": [
     {
       "fonte": "agecom",
@@ -7,7 +7,7 @@
       "modo": "arquivo",
       "completa": false,
       "erro": null,
-      "ultimoSucesso": "2026-12-02T09:13:03.434Z",
+      "ultimoSucesso": "2026-12-02T18:13:03.662Z",
       "totalNoFeed": 54,
       "selecionados": 15,
       "ignorados": {
@@ -21,7 +21,7 @@
       "modo": "arquivo",
       "completa": false,
       "erro": null,
-      "ultimoSucesso": "2026-12-02T09:13:03.434Z",
+      "ultimoSucesso": "2026-12-02T18:13:03.662Z",
       "totalNoFeed": 15,
       "selecionados": 1,
       "ignorados": {
