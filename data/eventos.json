@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-01T18:13:04.075Z",
+  "geradoEm": "2026-12-02T09:13:03.434Z",
   "fontes": [
     {
       "fonte": "agecom",
@@ -7,11 +7,11 @@
       "modo": "arquivo",
       "completa": false,
       "erro": null,
-      "ultimoSucesso": "2026-12-01T18:13:04.075Z",
+      "ultimoSucesso": "2026-12-02T09:13:03.434Z",
       "totalNoFeed": 54,
-      "selecionados": 17,
+      "selecionados": 15,
       "ignorados": {
-        "ja-passou": 37
+        "ja-passou": 39
       },
       "erros": []
     },
@@ -21,7 +21,7 @@
       "modo": "arquivo",
       "completa": false,
       "erro": null,
-      "ultimoSucesso": "2026-12-01T18:13:04.075Z",
+      "ultimoSucesso": "2026-12-02T09:13:03.434Z",
       "totalNoFeed": 15,
       "selecionados": 1,
       "ignorados": {
@@ -31,50 +31,6 @@
     }
   ],
   "eventos": [
-    {
-      "source_id": "agecom:299036",
-      "name": "Lançamento de software: Lattes Manager",
-      "start_date": "2026-11-30T22:00:00.000Z",
-      "end_date": "2026-12-01T00:00:00.000Z",
-      "location": "Online - Canal no Youtube do Núcleo de Estudos e Pesquisas em Experimentação e Melhoramento Vegetal",
-      "campus": "florianopolis",
-      "image_url": "https://noticias.ufsc.br/files/2026/11/Ingter4-1024x551.png",
-      "ticket_url": null,
-      "info_url": "https://noticias.ufsc.br/event/lancamento-de-software-lattes-manager/",
-      "description": "Projeto de gestão do Currículo Lattes e comprovantes acadêmicos desenvolvido na Universidade Federal de Santa Catarina (UFSC), o software Lattes Manager tem como objetivo organizar certificações, portarias e artigos na hora de prestar contas em progressões funcionais, concursos, relatórios da Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (Capes) e editais de fomento. O lançamento será realizado nesta segunda-feira, 30 de novembro, às 19h, no canal do Núcleo de Estudos e Pesquisas em Experimentação e Melhoramento Vegetal (Nepem), no Youtube.\n\nCriado pelo professor, Tiago Olivoto, do Centro de Ciências Agrárias (CCA), o Lattes Manager é um software gratuito e 100% local que automatiza a organização e a comprovação do Currículo Lattes.\n\nO espaço web importa o XML oficial do Lattes e organiza os comprovantes automaticamente em pastas no computador, gera um dossiê único em PDF, com milhares de páginas, capa personalizada, sumário interativo e links clicáveis. A ferramenta é utilizada para progressões e concursos. Tudo funciona localmente no computador do usuário, com privacidade total dos dados e código aberto para Windows, macOS e Linux.\n\nPara mais informações, acesse o repositório oficial.",
-      "tags": [
-        "apresentação",
-        "live",
-        "centro de ciências agrárias (cca)",
-        "lattes",
-        "nepem",
-        "software"
-      ],
-      "category": "palestra",
-      "is_free": true,
-      "is_all_day": false
-    },
-    {
-      "source_id": "agecom:298908",
-      "name": "Processos criativos: espetáculos teatrais",
-      "start_date": "2026-11-30T22:30:00.000Z",
-      "end_date": "2026-11-30T23:30:00.000Z",
-      "location": "Caixa Preta (Bloco D do CCE) e Teatro Carmen Fossari",
-      "campus": "florianopolis",
-      "image_url": "https://noticias.ufsc.br/files/2026/11/A-Lição-768x1086.jpeg",
-      "ticket_url": null,
-      "info_url": "https://noticias.ufsc.br/event/processos-criativos-espetaculos-teatrais/",
-      "description": "Estudantes da disciplina de Processos Criativos do curso de Artes Cênicas da Universidade Federal de Santa Catarina (UFSC) apresentam nos dias 30 de novembro, 02, 04, 07, 08, 09 e 11 de dezembro uma sequência de espetáculos teatrais gratuitos, que integram a Mostra de Artes Cênicas 2026.2. Ao todo, serão sete apresentações com temas diferentes entre si que serão apresentadas na Caixa Preta (Bloco D do CCE) e no Teatro Carmen Fossari. A retirada de ingressos ocorrerá 30 minutos antes de cada sessão.\n\nAs montagens abordam assuntos como machismo, conflito conjugal, saúde mental, crítica ao consumismo, cultura indígena e quilombola. Todo o trabalho de escolha da poética, adaptação de textos, concepções, desenvolvimento de personagens e ensaios foi construído durante o segundo semestre de 2026. Os estudantes contaram com o apoio dos professores da disciplina e também de estruturas da própria Universidade, como o Laboratório de Figurinos (LabFig), Laboratório de Estudos em Iluminação Cênica (LabLuz), o Laboratório de Cenotécnica e o Departamento Artístico Cultural (DAC).\n\nO público pode conferir a autoclassificação indicativa de cada espetáculo no site de divulgação, pois algumas montagens podem conter elementos potencialmente desencadeadores (gatilhos), como: luzes estroboscópicas, efeitos sonoros intensos, representações de violência, linguagem adulta e palavrões.\n\nEspetáculos na Caixa Preta, localizada no andar térreo do Bloco D do Centro de Comunicação e Expressão (CCE/UFSC):\n\nAlvorecer – 30/11, às 19h30\n\nUbuntu – eu sou porque nós somos – 02/12, às 20h\n\nA Lição – 04/12, às 19h e 20h30 (sessão dupla)\n\nO papel de parede amarelo – 07/12, às 19h30\n\nSimpatia – 11/12, às 19h\n\nEspetáculo no Teatro Carmen Fossari (Teatrinho da UFSC)\n\nO Santo e a Porca – 08/12, às 19h\n\nMais informações sobre cada espetáculo no site.",
-      "tags": [
-        "espetáculo",
-        "teatro",
-        "artes cênicas",
-        "processos criativos"
-      ],
-      "category": "cultura",
-      "is_free": true,
-      "is_all_day": false
-    },
     {
       "source_id": "agecom:298635",
       "name": "Exposição coletiva ‘Tradições Natalinas’, do Grupo Bordando Tradições",
