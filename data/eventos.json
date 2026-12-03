@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-03T09:13:03.357Z",
+  "geradoEm": "2026-12-03T18:13:03.379Z",
   "fontes": [
     {
       "fonte": "agecom",
@@ -7,11 +7,11 @@
       "modo": "arquivo",
       "completa": false,
       "erro": null,
-      "ultimoSucesso": "2026-12-03T09:13:03.357Z",
+      "ultimoSucesso": "2026-12-03T18:13:03.379Z",
       "totalNoFeed": 53,
-      "selecionados": 14,
+      "selecionados": 15,
       "ignorados": {
-        "ja-passou": 39
+        "ja-passou": 38
       },
       "erros": []
     },
@@ -21,7 +21,7 @@
       "modo": "arquivo",
       "completa": false,
       "erro": null,
-      "ultimoSucesso": "2026-12-03T09:13:03.357Z",
+      "ultimoSucesso": "2026-12-03T18:13:03.379Z",
       "totalNoFeed": 15,
       "selecionados": 1,
       "ignorados": {
@@ -91,6 +91,42 @@
       "category": "cultura",
       "is_free": true,
       "is_all_day": false
+    },
+    {
+      "source_id": "agecom:299185",
+      "name": "Celebração: UFSC 66 anos",
+      "start_date": "2026-12-07T03:00:00.000Z",
+      "end_date": "2026-12-08T02:59:59.000Z",
+      "location": "UFSC - Campus Trindade",
+      "campus": "florianopolis",
+      "image_url": "https://noticias.ufsc.br/files/2026/12/escola-portátil-1024x683.jpeg",
+      "ticket_url": null,
+      "info_url": "https://noticias.ufsc.br/event/celebracao-ufsc-66-anos/",
+      "description": "A Universidade Federal de Santa Catarina (UFSC) celebra 66 anos de fundação com espetáculos teatrais e apresentações musicais entre os dias 7 e 18 de dezembro. No dia do aniversário, 18 de dezembro, o Coral da UFSC apresenta Gerações: a força que vem do canto com clássicos da canção ao folclore e à música popular. A participação é gratuita, aberta à comunidade universitária e ao público em geral. A iniciativa é da Secretaria de Cultura e Arte (SeCArte), em parceria com o Departamento Artístico Cultural (DAC) e o Curso de Graduação em Artes Cênicas.\n\nAs comemorações começam na segunda-feira, 7 de dezembro, com a Mostra de Artes Cênicas, que reúne apresentações das disciplinas ofertadas neste semestre, além de projetos de pesquisa e extensão do Curso de Graduação em Artes Cênicas da UFSC. Ao longo da semana, serão apresentados os espetáculos O Papel de Parede Amarelo, O Santo e a Porca, Retrato de Nós: Contado por Nós e Simpatia.\n\nNa semana seguinte, a partir de 15 de dezembro, o DAC recebe as atrações no Teatro Carmen Fossari. Às 19h, será apresentado o espetáculo de encerramento do ano da Escola Portátil de Música de Florianópolis. A apresentação traz um repertório rico e diversificado da música brasileira, reunindo arranjos instrumentais e canções em ritmos como choro, baião, samba e samba-canção, entre outros gêneros.\n\nNo dia 16 de dezembro, às 20h, a banda catarinense John Bala Jones realiza um show com releituras de músicas autorais, incorporando novos elementos musicais e participações de convidados. Com forte influência do rock, funk, soul, rap, samba e de diversos ritmos brasileiros, o grupo construiu uma sonoridade contagiante e autêntica, que une diferentes referências da música popular em apresentações marcadas pela energia e pela diversidade musical. Os ingressos são gratuitos e limitados, com retirada antecipada pela plataforma Sympla.\n\nNa quinta-feira, 17 de dezembro, o teatro recebe o espectáculo Eu, Zumbi, protagonizado por Cristiano Mariano. Na montagem, um morto-vivo sobe ao palco para fazer humor ácido sobre a vida, ou sobre a falta dela, em uma apresentação que combina crítica, ironia e reflexão.\n\nEm seguida, ocorre a apresentação final de Corpo Sonoro, um laboratório de pesquisa e prática em música corporal conduzido pela artista Tatiana Zassou. Desenvolvido no âmbito do programa Colarte da UFSC em 2026, o projeto reúne experimentações sonoras e corporais que exploram o corpo como instrumento musical e meio de expressão artística.\n\nEncerrando a noite, às 19h30, na Igrejinha da UFSC, o projeto Igrejinha Musical apresenta o recital Marinheiros: Viagem em Alto-Mar. O espetáculo reúne canções e poemas inspirados no universo marítimo, interpretados por Eduardo Bassani e Renan Adão, músicos de Florianópolis, em uma apresentação para piano, violino e voz que convida o público a embarcar em uma viagem musical pelos mares da imaginação.\n\nA programação encerra na sexta-feira, 18 de dezembro, aniversário da Universidade Federal de Santa Catarina com a apresentação do espetáculo Gerações: a força que vem do canto, do Coral da UFSC, às 19h, no Teatro Carmen Fossari.\n\nO grupo apresenta um repertório que celebra a memória e a conexão entre diferentes gerações por meio da música. De clássicos da canção ao folclore e à música popular, a apresentação evidencia a força do canto coletivo como espaço de acolhimento, renovação e encontro. Mais do que um concerto, o espetáculo é um convite à reflexão sobre a capacidade da arte de unir pessoas, transformar realidades e projetar novos horizontes para o futuro.\n\n“É uma grande alegria comemorar o aniversário da UFSC com Arte, mostrando que a nossa universidade tem um papel importante na Cultura de Santa Catarina. A UFSC é uma universidade de excelência, não só na ciência, mas também nas suas produções artístico-culturais”, destaca a secretária de Cultura e Arte da UFSC, professora Maria de Lourdes Alves Borges.\n\nA programação completa está disponível no aniversario.ufsc.br.",
+      "tags": [
+        "apresentação",
+        "apresentação musical",
+        "atrações culturais",
+        "comemoração",
+        "evento comemorativo",
+        "exposição",
+        "musical",
+        "show musical",
+        "teatro",
+        "colarte",
+        "coral da ufsc",
+        "curso de graduação em artes cênicas",
+        "departamento artístico-cultural (dac)",
+        "escola portátil de música de florianópolis",
+        "igrejinha da ufsc",
+        "igrejinha musical",
+        "john bala jones",
+        "secretaria de cultura arte e esporte (secarte)",
+        "teatro carmen fossari"
+      ],
+      "category": "curso",
+      "is_free": true,
+      "is_all_day": true
     },
     {
       "source_id": "agecom:298930",
@@ -188,7 +224,7 @@
       "image_url": "https://noticias.ufsc.br/files/2026/12/WhatsApp-Image-2026-11-28-at-18.21.27.jpeg",
       "ticket_url": null,
       "info_url": "https://noticias.ufsc.br/event/4a-mostra-catarina-fantastica/",
-      "description": "A 4ª Mostra Catarina Fantástica traz ao Campus da Universidade Federal de Santa Catarina (UFSC), no dia 8 de dezembro, uma palestra sobre o cinema irlandês de terror e um minicurso de curadoria de filmes para festivais de cinema independente. As atividades contam com o apoio do curso de Cinema da UFSC e serão realizadas a partir das 15h, de forma gratuita, no auditório Elke Hering da Biblioteca Central (BU/UFSC), em Florianópolis.\n\nA programação recebe presença de Sanio Santos da Silva, professor da Universidade do Estado da Bahia e líder do Grupo de Estudos e Pesquisas sobre Cinema Irlandês Contemporâneo. Silva dedicou sua carreira aos filmes irlandeses e as interfaces entre literatura e cinema. O professor lançou o livro Na raiz de todos os males: terror doméstico no século XXI. A obra dialoga com as investigações sobre as manifestações contemporâneas do horror.\n\nEm sequência, a pesquisadora Yasmine evaristo, de Belo Horizonte (MG), compartilha ideias, experiências e provocações sobre curadoria, representatividade e linguagem do cinema. Na oficina serão abordados o papel da curadoria para além de escolha de filmes; a criação de uma linha curatorial com identidade; critérios de seleção, diversidade, ética e viabilidade, escrita de textos curatoriais e mediação com o público e consultoria sensível e relação com realizadores, públicos e território.\n\nOutras informações no perfil da 4ª Mostra Catarina Fantástica no Instagram.",
+      "description": "A 4ª Mostra Catarina Fantástica traz ao Campus da Universidade Federal de Santa Catarina (UFSC), no dia 8 de dezembro, uma palestra sobre o cinema irlandês de terror e um minicurso de curadoria de filmes para festivais de cinema independente. As atividades contam com o apoio do curso de Cinema da UFSC e serão realizadas a partir das 15h, de forma gratuita, no auditório Elke Hering da Biblioteca Central (BU/UFSC), em Florianópolis.\n\nA programação recebe presença de Sanio Santos da Silva, professor da Universidade do Estado da Bahia e líder do Grupo de Estudos e Pesquisas sobre Cinema Irlandês Contemporâneo. Silva dedicou sua carreira aos filmes irlandeses e as interfaces entre literatura e cinema. O professor lançou o livro Na raiz de todos os males: terror doméstico no século XXI. A obra dialoga com as investigações sobre as manifestações contemporâneas do horror.\n\nEm sequência, a pesquisadora Yasmine Evaristo, de Belo Horizonte (MG), compartilha ideias, experiências e provocações sobre curadoria, representatividade e linguagem do cinema. Na oficina serão abordados o papel da curadoria para além de escolha de filmes; a criação de uma linha curatorial com identidade; critérios de seleção, diversidade, ética e viabilidade, escrita de textos curatoriais e mediação com o público e consultoria sensível e relação com realizadores, públicos e território.\n\nOutras informações no perfil da 4ª Mostra Catarina Fantástica no Instagram.",
       "tags": [
         "apresentação",
         "bu/ufsc",
