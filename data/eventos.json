@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-02T18:13:03.662Z",
+  "geradoEm": "2026-12-03T09:13:03.357Z",
   "fontes": [
     {
       "fonte": "agecom",
@@ -7,9 +7,9 @@
       "modo": "arquivo",
       "completa": false,
       "erro": null,
-      "ultimoSucesso": "2026-12-02T18:13:03.662Z",
-      "totalNoFeed": 54,
-      "selecionados": 15,
+      "ultimoSucesso": "2026-12-03T09:13:03.357Z",
+      "totalNoFeed": 53,
+      "selecionados": 14,
       "ignorados": {
         "ja-passou": 39
       },
@@ -21,7 +21,7 @@
       "modo": "arquivo",
       "completa": false,
       "erro": null,
-      "ultimoSucesso": "2026-12-02T18:13:03.662Z",
+      "ultimoSucesso": "2026-12-03T09:13:03.357Z",
       "totalNoFeed": 15,
       "selecionados": 1,
       "ignorados": {
@@ -31,45 +31,6 @@
     }
   ],
   "eventos": [
-    {
-      "source_id": "agecom:298635",
-      "name": "Exposição coletiva ‘Tradições Natalinas’, do Grupo Bordando Tradições",
-      "start_date": "2026-12-01T03:00:00.000Z",
-      "end_date": "2026-12-02T02:59:59.000Z",
-      "location": "Espaços expositivos Galeria Hall Principal e Lounge",
-      "campus": "florianopolis",
-      "image_url": "https://noticias.ufsc.br/files/2026/11/portal-tradições-natalinas-.png",
-      "ticket_url": null,
-      "info_url": "https://noticias.ufsc.br/event/exposicao-coletiva-tradicoes-natalinas-do-grupo-bordando-tradicoes/",
-      "description": "A Biblioteca Central da Universidade Federal de Santa Catarina (BU/UFSC) recebe, de 1º de dezembro a 6 de janeiro de 2027, a exposição coletiva Tradições Natalinas, do Grupo Bordando Tradições. A mostra estará aberta à visitação nos espaços expositivos Galeria Hall Principal e Lounge, com entrada gratuita e aberta à comunidade em geral, de segunda a sexta-feira, das 7h30 às 22h, e, a partir do dia 14/12, das 7h às 13h.\n\nA exposição celebra as manifestações culturais e os costumes que fazem parte do Natal na Ilha de Santa Catarina, com destaque para as tradições de origem açoriana, preservadas e transmitidas entre gerações. Nesta edição, o grupo apresenta uma coleção de bordados em tecido inspirados em elementos do imaginário e da cultura natalina, como a Missa do Galo, o Presépio e o Terno de Reis, entre outras manifestações tradicionais.\n\nPor meio da arte do bordado, os artistas resgatam memórias, histórias, religiosidade e saberes populares, transformando tecidos e linhas em registros afetivos da cultura da ilha. Cada obra retrata aspectos do cotidiano, das celebrações e dos costumes que permanecem vivos na memória das comunidades.\n\nGrupo Bordando Tradições\n\nO Coletivo Bordando Tradições dedica-se à valorização, à preservação e à difusão da cultura popular catarinense por meio da arte do bordado. Suas integrantes desenvolvem peças inspiradas nas manifestações culturais, nas memórias e nos afetos da Ilha de Santa Catarina, representando tradições como o Boi-de-Mamão, além de práticas, saberes e elementos ligados à ancestralidade. O grupo é coordenado por Eneida Soares de Macedo, Ione Andrade Candido e Nerivalda Duarte de Sousa, que atuam na valorização e na preservação das manifestações culturais de Santa Catarina.\n\nA mostra é um convite para conhecer e valorizar a riqueza cultural da Ilha de Santa Catarina, celebrando o Natal por meio da arte, da memória e da delicadeza do fazer artesanal.",
-      "tags": [
-        "exposição",
-        "bu/ufsc"
-      ],
-      "category": "cultura",
-      "is_free": true,
-      "is_all_day": true
-    },
-    {
-      "source_id": "agecom:298469",
-      "name": "Palestra: ‘A saúde como direito humano em tempos incertos’",
-      "start_date": "2026-12-01T17:00:00.000Z",
-      "end_date": "2026-12-01T19:00:00.000Z",
-      "location": "Auditório do Espaço Físico Integrado (EFI)",
-      "campus": "florianopolis",
-      "image_url": "https://noticias.ufsc.br/files/2026/11/CartazBen.png",
-      "ticket_url": null,
-      "info_url": "https://noticias.ufsc.br/event/palestra-a-saude-como-direito-humano-em-tempos-incertos/",
-      "description": "A Cátedra Unesco de Bioética e Saúde Coletiva da Universidade Federal de Santa Catarina (UFSC) e os programas de Pós-Graduação em Saúde Coletiva, Filosofia e Interdisciplinar em Ciências Humanas promovem em 1° de dezembro a palestra internacional Ensuring health as a human right in uncertain times (A saúde como direito humano em tempos incertos), com Benjamin Mason Meier. O ministrante é professor de políticas de saúde global na University of North Carolina at Chaper Hill, nos Estados Unidos, e visita a UFSC com bolsa Fulbright.\n\nA pesquisa de Meier dedica-se à governança da saúde global, à relação entre saúde e direitos humanos e ao direito sanitário global, articulando direito internacional, políticas públicas e saúde global. Entre os temas que ele estuda estão a covid-19, o HIV/aids, a água e o saneamento, o controle do tabaco e a saúde de mulheres e crianças. Seu site destaca, entre as publicações de referência, Human Rights in Global Health: Rights-Based Governance for a Globalizing World, Foundations of Global Health & Human Rights e Global Health Law & Policy: Ensuring Justice for a Healthier World.\n\nNa palestra, o professor discutirá como assegurar a saúde como direito humano em um cenário internacional de incertezas, tema de interesse para estudantes, docentes, pesquisadores e profissionais da saúde coletiva, da bioética, da filosofia, do direito e das ciências humanas.\n\nO evento será das 14h às 16h, no Auditório do Espaço Físico Integrado (EFI), no campus Trindade. A palestra será proferida em inglês, com tradução consecutiva para o português.\n\nMais informações sobre o palestrante: https://www.benjaminmasonmeier.com\n\nMais informações: http://ppgsc.paginas.ufsc.br/?p=14409",
-      "tags": [
-        "palestra",
-        "cátedra unesco de bioética e saúde coletiva",
-        "palestra internacional"
-      ],
-      "category": "palestra",
-      "is_free": null,
-      "is_all_day": false
-    },
     {
       "source_id": "agecom:298969",
       "name": "Seminário de Confiabilidade Informacional 2026",
@@ -235,6 +196,35 @@
         "mostra catarina fantástica"
       ],
       "category": "cultura",
+      "is_free": true,
+      "is_all_day": false
+    },
+    {
+      "source_id": "agecom:299086",
+      "name": "Encontro de Consumidores(as) da Grande Florianópolis",
+      "start_date": "2026-12-10T11:30:00.000Z",
+      "end_date": "2026-12-10T20:00:00.000Z",
+      "location": "Auditório do Centro Socioeconômico (CSE)",
+      "campus": "florianopolis",
+      "image_url": "https://noticias.ufsc.br/files/2026/11/Cópia-de-CARDS-Encontros-de-consumidores-Cartaz-A3-retrato-768x1086.jpg",
+      "ticket_url": "https://docs.google.com/forms/d/e/1FAIpQLSfQXgX4Tpv6uJAiG_NQXvSG0IW7mZbrxmwOiCdcfRSMNgryxA/viewform",
+      "info_url": "https://noticias.ufsc.br/event/encontro-de-consumidoresas-da-grande-florianopolis/",
+      "description": "A Associação de Consumidores de Alimentos Agroecológicos e Orgânicos de Florianópolis e Região (Acaflor), em parceria com o Laboratório de Comercialização da Agricultura Familiar (Lacaf) da Universidade Federal de Santa Catarina (UFSC), realiza o II Encontro de Consumidores(as) da Grande Florianópolis, no dia 10 de dezembro, das 8h30 às 17h, no Auditório do Centro Socioeconômico (CSE), em Florianópolis. Durante o evento, será realizada uma feira de agricultura familiar e artesanato, com a comercialização de produtos da agricultura familiar, da agroecologia e da economia solidária. As inscrições são gratuitas e podem ser realizadas até 8 de dezembro pelo formulário.\n\nA abertura do evento recebe palestra com o professor Paulo Niederle, autor do livro Ativismos alimentares e politização da alimentação, mediada pelo deputado estadual Marquito, presidente da Comissão de Meio Ambiente e Desenvolvimento Sustentável da Assembleia Legislativa de Santa Catarina (Alesc). Em seguida haverá mesa-redonda com representantes de organizações parceiras que atuam na promoção de alimentos sustentáveis na região.\n\nO período da tarde terá apresentação de experiência da Gomo Coop, a primeira Cooperativa de Consumo Participativa da América Latina, localizada em São Paulo, que trará a temática da comercialização cooperativa e diversificação de mercados. Na sequência, serão instalados grupos de trabalho voltados à construção coletiva de estratégias de organização dos consumidores e de aproximação com os agricultores.\n\nA participação é aberta a consumidores, agricultores familiares, organizações da sociedade civil e à comunidade interna e externa. A inscrição dá direito a certificado de oito horas.\n\nA iniciativa busca fortalecer o diálogo entre a universidade e a sociedade sobre consumo responsável, agroecologia, agricultura familiar e formas coletivas de organização e comercialização de alimentos.\n\nO encontro é promovido em parceria com o Programa de Pós-Graduação em Agroecossistemas (PPGA/UFSC), o Centro de Estudos e Promoção da Agricultura de Grupo (Cepagro), a Associação Slow Food Brasil, o Núcleo de Pesquisa de Nutrição em Produção de Refeições (Nuppre/UFSC) e o Programa Mais Gestão (MDA).\n\nProgramação\n\n8h30 Credenciamento;\n\n9h Abertura do evento e palestra com Paulo Niederle, sob mediação de Marquito;\n\n11h Mesa-redonda com representantes do Lacaf, Cepagro, Slow Food, Acaflor e Nuppre;\n\n12h30 Intervalo para almoço;\n\n13h30 Apresentação de experiência – Gomo Coop;\n\n15h Grupos de trabalho (Abertura de um mercado gerenciado pelos consumidores; Estratégias para a Educação Alimentar, Ambiental e para o Consumo; Desincubação das Células de Consumidores Responsáveis – CCR)\n\n16h20: Coffee break da agricultura familiar;\n\n17h: Assembleia da Acaflor.\n\nMais informações no Instagram da Acaflor e do Lacaf ou pelo e-mail assconsumidoresrgf@gmail.com.",
+      "tags": [
+        "encontro",
+        "feira",
+        "mesa-redonda",
+        "palestra",
+        "acaflor",
+        "agricultura familiar",
+        "cepagro",
+        "cse",
+        "encontro de consumidores",
+        "nuppre",
+        "ppga",
+        "sustentabilidade"
+      ],
+      "category": "palestra",
       "is_free": true,
       "is_all_day": false
     },
