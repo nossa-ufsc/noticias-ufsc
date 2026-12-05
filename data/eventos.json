@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-04T18:13:03.457Z",
+  "geradoEm": "2026-12-05T09:13:03.186Z",
   "fontes": [
     {
       "fonte": "agecom",
@@ -7,11 +7,11 @@
       "modo": "arquivo",
       "completa": false,
       "erro": null,
-      "ultimoSucesso": "2026-12-04T18:13:03.457Z",
+      "ultimoSucesso": "2026-12-05T09:13:03.186Z",
       "totalNoFeed": 53,
-      "selecionados": 16,
+      "selecionados": 14,
       "ignorados": {
-        "ja-passou": 37
+        "ja-passou": 39
       },
       "erros": []
     },
@@ -21,7 +21,7 @@
       "modo": "arquivo",
       "completa": false,
       "erro": null,
-      "ultimoSucesso": "2026-12-04T18:13:03.457Z",
+      "ultimoSucesso": "2026-12-05T09:13:03.186Z",
       "totalNoFeed": 15,
       "selecionados": 1,
       "ignorados": {
@@ -31,47 +31,6 @@
     }
   ],
   "eventos": [
-    {
-      "source_id": "agecom:298969",
-      "name": "Seminário de Confiabilidade Informacional 2026",
-      "start_date": "2026-12-02T03:00:00.000Z",
-      "end_date": "2026-12-04T02:59:59.000Z",
-      "location": "Canal do canal do CIDAD no YouTube",
-      "campus": "florianopolis",
-      "image_url": "https://noticias.ufsc.br/files/2026/11/Principal-Estático_CIDAD-2026-578x770.png",
-      "ticket_url": null,
-      "info_url": "https://noticias.ufsc.br/event/seminario-de-confiabilidade-informacional-2026/",
-      "description": "Confiabilidade Informacional e Combate à Desinformação no Ambiente Digital (CIDAD), projeto de extensão desenvolvido pela Universidade do Estado de Santa Catarina (Udesc) e pela Biblioteca Universitária da Universidade Federal de Santa Catarina (BU/UFSC), divulgou a programação completa da sexta edição do Seminário de Confiabilidade Informacional 2026, que neste ano tem como tema Realidade Sintética, Guerra Informacional e o Futuro do Conhecimento. O evento será realizado nos dias 2 e 3 de dezembro, em formato online, com transmissão pelo canal do canal do CIDAD no YouTube.\n\nCom quatro mesas de debate e a participação de 12 palestrantes de diferentes instituições, o seminário propõe uma reflexão sobre os desafios contemporâneos da confiabilidade informacional diante do avanço das tecnologias digitais, da inteligência artificial e da concentração de poder econômico e tecnológico nas grandes empresas de tecnologia. A programação aborda questões relacionadas à guerra informacional, à soberania digital, às transformações cognitivas provocadas pela inteligência artificial generativa e ao papel das bibliotecas, da leitura e das instituições científicas na construção e na preservação do conhecimento.\n\nO debate ganha relevância diante do avanço da inteligência artificial agêntica e da crescente presença de conteúdos sintéticos nos ambientes digitais. Essas transformações impactam diretamente as formas de interação, a percepção da realidade e os processos de produção, circulação e validação do conhecimento. Outro eixo central do evento será a discussão sobre as disputas geopolíticas e informacionais, considerando o poder das big techs na gestão dos fluxos de informação, na vigilância de dados e na modulação de narrativas. O seminário também pretende discutir os riscos de deterioração epistêmica e científica, os desafios para a democracia e as possibilidades de construção de caminhos para a soberania tecnológica.\n\nProgramação\n\n2 de dezembro (quarta-feira)\n\n10h às 12h – Abertura e Mesa 1: Guerra informacional\n\n•\nLetícia Cesarino (UFSC)\n\n•\nPaolo Demuru (ESPM)\n\n•\nMarilda Silveira (IDP/IBRADE)\n\nMediação: José Claudio Matos (UDESC/CIDAD).\n\n14h às 16h – Mesa 2: Bibliotecas, leitura e o futuro do conhecimento\n\n•\nLourenço Mutarelli\n\n•\nAlexandre Linck (Unisul)\n\n•\nDaniele Achilles (Unirio)\n\nMediação: José Claudio Matos (Udesc/CIDAD).\n\n3 de dezembro (quinta-feira)\n\n10h às 12h – Mesa 3: Realidade sintética e cognição social\n\n•\nLidiane da Silva\n\n•\nLeticia Moraes (UFPB)\n\n•\nLuis Henrique Gonçalves (USP)\n\nMediação: Suely Figueiredo (CIDAD).\n\n14h às 16h – Mesa 4: Soberania digital\n\n•\nWalter Lippold (UFRGS)\n\n•\nSérgio Amadeu (UFABC)\n\n•\nRoseli Fígaro (USP)\n\nMediação: Marcos Alves (Unesp/CIDAD).\n\nPara mais informações sobre o evento através do site do projeto CIDAD ou pelo instagram @confiabilidadeinformacional",
-      "tags": [
-        "seminário",
-        "bu/ufsc",
-        "projeto cidad",
-        "udesc"
-      ],
-      "category": "palestra",
-      "is_free": true,
-      "is_all_day": true
-    },
-    {
-      "source_id": "agecom:299058",
-      "name": "Mostra de talentos: Festival Teatral",
-      "start_date": "2026-12-03T22:00:00.000Z",
-      "end_date": "2026-12-03T22:15:00.000Z",
-      "location": "Teatro Carmen Fossari",
-      "campus": "florianopolis",
-      "image_url": "https://noticias.ufsc.br/files/2026/11/Cartaz-ANE-03-12_compressed_page-0001-768x1085.jpg",
-      "ticket_url": null,
-      "info_url": "https://noticias.ufsc.br/event/mostra-de-talentos-festival-teatral/",
-      "description": "O Projeto Sociocultural Arte nas Escolas leva aos palcos de Florianópolis o resultado do trabalho desenvolvido com alunos nas aulas de teatro. A mostra de talentos – Festival Teatral acontece no dia 3 de dezembro, quinta-feira, a partir das 19h, no Teatro Carmen Fossari (UFSC), com entrada gratuita. Na programação da noite, três espetáculos se sucedem: A Escola do Fundo do Mar, às 19h; Peter Pan, às 19h45; e Coraline, às 20h45. Os ingressos são gratuitos e devem ser retirados diretamente com a secretaria do projeto.",
-      "tags": [
-        "teatro",
-        "arte e esporte (secarte)",
-        "teatro carmen fossari"
-      ],
-      "category": "cultura",
-      "is_free": true,
-      "is_all_day": false
-    },
     {
       "source_id": "agecom:299060",
       "name": "Roda de Choro",
