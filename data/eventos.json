@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-05T18:13:03.980Z",
+  "geradoEm": "2026-12-05T22:49:55.875Z",
   "fontes": [
     {
       "fonte": "agecom",
@@ -7,11 +7,11 @@
       "modo": "arquivo",
       "completa": false,
       "erro": null,
-      "ultimoSucesso": "2026-12-05T18:13:03.980Z",
+      "ultimoSucesso": "2026-12-05T22:49:55.875Z",
       "totalNoFeed": 53,
-      "selecionados": 14,
+      "selecionados": 13,
       "ignorados": {
-        "ja-passou": 39
+        "ja-passou": 40
       },
       "erros": []
     },
@@ -21,7 +21,7 @@
       "modo": "arquivo",
       "completa": false,
       "erro": null,
-      "ultimoSucesso": "2026-12-05T18:13:03.980Z",
+      "ultimoSucesso": "2026-12-05T22:49:55.875Z",
       "totalNoFeed": 15,
       "selecionados": 1,
       "ignorados": {
@@ -31,26 +31,6 @@
     }
   ],
   "eventos": [
-    {
-      "source_id": "agecom:299060",
-      "name": "Roda de Choro",
-      "start_date": "2026-12-04T21:00:00.000Z",
-      "end_date": "2026-12-04T21:15:00.000Z",
-      "location": "Igrejinha da UFSC",
-      "campus": "florianopolis",
-      "image_url": "https://noticias.ufsc.br/files/2026/11/Roda-de-Choro-UFSC-2026____-819x1024.jpg",
-      "ticket_url": null,
-      "info_url": "https://noticias.ufsc.br/event/roda-de-choro/",
-      "description": "Nesta sexta-feira, 4 de dezembro, às 18h, a Igrejinha da Universidade Federal de Santa Catarina (UFSC) recebe mais uma edição da Roda de Choro UFSC. O evento é livre e gratuito, com participação aberta. Para participar, basta trazer um instrumento musical. A iniciativa reúne músicos de diferentes idades, aproximando discentes, docentes e a comunidade externa em um evento gratuito e marcado pela partilha de experiências artísticas. A Roda de Choro fortalece os laços entre as comunidades interna e externa da Universidade Federal de Santa Catarina (UFSC) e entre diferentes gerações.\n\nO evento é uma realização do estudante de Engenharia Elétrica da UFSC Nuran Pereira de Faria Campos e do Instituto Choro Campeche, com apoio do Departamento Artístico Cultural (DAC), vinculado à Secretaria de Cultura e Arte da UFSC (SeCArte).",
-      "tags": [
-        "roda cultural",
-        "departamento artístico-cultural (dac)",
-        "roda de choro ufsc"
-      ],
-      "category": "cultura",
-      "is_free": true,
-      "is_all_day": false
-    },
     {
       "source_id": "agecom:299249",
       "name": "Espetáculo: ‘Amor e informação’",
