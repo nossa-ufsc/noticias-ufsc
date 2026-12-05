@@ -165,4 +165,20 @@ describe('coletarFonte', () => {
       'iCal: ECONNRESET | arquivo: HTTP 403 | widget: HTTP 403'
     );
   });
+
+  test('limita links extraídos por página e total de páginas de evento por fonte', async () => {
+    expect(linksDoArquivo(html('agecom-arquivo.html'), 'noticias.ufsc.br', 5).length).toBe(5);
+    expect(linksDoWidget(html('agecom-home.html'), 'noticias.ufsc.br', 3).length).toBe(3);
+
+    const paginasEvento: string[] = [];
+    const baixar: Baixar = async (url) => {
+      if (url.includes('ai1ec_exporter_controller')) throw new Error('ECONNRESET');
+      if (url === 'https://noticias.ufsc.br/event/') return html('agecom-arquivo.html');
+      if (url === 'https://noticias.ufsc.br/') return html('agecom-home.html');
+      paginasEvento.push(url);
+      return html('agecom-evento.html');
+    };
+    await coletarFonte(FONTES.agecom, AGORA, { baixar, pausaMs: 0, maxPaginasEvento: 4, log: () => {} });
+    expect(paginasEvento.length).toBe(4);
+  });
 });

@@ -5,8 +5,11 @@ import { detectarCampus, limparLocal } from './campus.js';
 import { classificar, limparTags } from './categorias.js';
 import { toInterval } from './dates.js';
 import { htmlParaTexto, textoPuro } from './html.js';
+import { ehIpLiteral } from './http.js';
 import { dateProp, text, textList, type IcalEvent } from './ical.js';
 import type { FeedSource, UfscEventRow } from './types.js';
+
+export const MAX_URL_LENGTH = 2048;
 
 export type Selecao =
   | { ok: true; row: UfscEventRow }
@@ -21,6 +24,37 @@ export function idDoUid(uid: string): string | null {
   return m ? m[1] : null;
 }
 
+function ehHostLocal(hostname: string): boolean {
+  const h = hostname.toLowerCase().replace(/\.$/, '');
+  return !h || h === 'localhost' || h.endsWith('.localhost') || h.endsWith('.local');
+}
+
+export function normalizarUrl(
+  raw: string,
+  opcoes: { permitirHttp?: boolean; hosts?: string[]; bloquearLocal?: boolean } = {}
+): string | null {
+  const trimmed = raw.trim();
+  if (!trimmed || trimmed.length > MAX_URL_LENGTH) return null;
+  let u: URL;
+  try {
+    u = new URL(trimmed);
+  } catch {
+    return null;
+  }
+  if (u.protocol !== 'https:' && !(opcoes.permitirHttp && u.protocol === 'http:')) return null;
+  if (u.username || u.password) return null;
+  if (u.port !== '' && u.port !== '443') return null;
+  const h = u.hostname.toLowerCase();
+  if (opcoes.bloquearLocal && (ehIpLiteral(h) || ehHostLocal(h))) return null;
+  if (opcoes.hosts) {
+    if (ehIpLiteral(h) || !opcoes.hosts.some((ok) => h === ok || h.endsWith(`.${ok}`))) return null;
+  }
+  u.protocol = 'https:';
+  const normalizada = u.toString();
+  if (normalizada.length > MAX_URL_LENGTH) return null;
+  return normalizada;
+}
+
 /**
  * X-WP-IMAGES-URL (já sem escapes): "thumbnail;url;w;h;crop,medium;url;w;h;crop,large;url;w;h;crop"
  * → melhor URL (large > medium > thumbnail) restrita aos hosts confiáveis.
@@ -31,34 +65,15 @@ export function melhorImagem(raw: string, hosts: string[]): string | null {
   for (const parte of raw.split(',')) {
     const campos = parte.split(';').map((c) => c.trim());
     const [nome, url] = campos;
-    if (nome && url && hostConfiavel(url, hosts)) porTamanho.set(nome, url);
+    if (!nome || !url) continue;
+    const normalizada = normalizarUrl(url, { permitirHttp: true, hosts });
+    if (normalizada) porTamanho.set(nome, normalizada);
   }
   return porTamanho.get('large') ?? porTamanho.get('medium') ?? porTamanho.get('thumbnail') ?? null;
 }
 
 export function hostConfiavel(url: string, hosts: string[]): boolean {
-  try {
-    const u = new URL(url);
-    if (u.protocol !== 'https:' && u.protocol !== 'http:') return false;
-    const h = u.hostname.toLowerCase();
-    return hosts.some((ok) => h === ok || h.endsWith(`.${ok}`));
-  } catch {
-    return false;
-  }
-}
-
-function httpsOuNull(url: string): string | null {
-  try {
-    const u = new URL(url.trim());
-    return u.protocol === 'https:' ? u.toString() : null;
-  } catch {
-    return null;
-  }
-}
-
-/** Força https em links http do próprio site (o feed mistura). */
-function paraHttps(url: string): string {
-  return url.replace(/^http:\/\//i, 'https://');
+  return normalizarUrl(url, { permitirHttp: true, hosts }) !== null;
 }
 
 export function normalizarEvento(
@@ -91,7 +106,7 @@ export function normalizarEvento(
 
     const imagem = melhorImagem(text(ev, 'X-WP-IMAGES-URL'), fonte.hosts);
     const permalink = text(ev, 'URL');
-    const info_url = permalink && hostConfiavel(permalink, fonte.hosts) ? paraHttps(permalink) : null;
+    const info_url = permalink ? normalizarUrl(permalink, { permitirHttp: true, hosts: fonte.hosts }) : null;
 
     const custoTipo = text(ev, 'X-COST-TYPE').toLowerCase();
     const custo = text(ev, 'X-COST');
@@ -106,8 +121,8 @@ export function normalizarEvento(
       campus,
       // Sem imagem confiável → string vazia: o app mostra a imagem padrão empacotada
       // (não gastar egress do bucket com um fallback remoto).
-      image_url: imagem ? paraHttps(imagem) : '',
-      ticket_url: httpsOuNull(text(ev, 'X-TICKETS-URL')),
+      image_url: imagem ?? '',
+      ticket_url: normalizarUrl(text(ev, 'X-TICKETS-URL'), { bloquearLocal: true }),
       info_url,
       description: descricao || null,
       tags: limparTags(categorias, tags),

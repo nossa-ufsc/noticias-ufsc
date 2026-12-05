@@ -6,7 +6,7 @@ import type { Coleta } from '../src/lib/coleta.js';
 import { selecionar } from '../src/lib/coleta.js';
 import { parseEvents } from '../src/lib/ical.js';
 import { alertas, montarSnapshot } from '../src/lib/snapshot.js';
-import { sincronizar, type OpcoesSync } from '../src/lib/sync.js';
+import { escaparMarkdown, sanitizarTextoLog, sincronizar, type OpcoesSync } from '../src/lib/sync.js';
 import type { SourceId, UfscEventRow } from '../src/lib/types.js';
 import { FONTES } from '../src/sources/index.js';
 
@@ -145,5 +145,20 @@ describe('snapshot e alertas', () => {
       { fontes: [{ fonte: 'agecom', status: 'ok', ultimoSucesso: '2026-11-23T18:00:00.000Z' }] }
     );
     expect(alertas(snap, agora, 'HTTP 500').map((a) => a.nivel)).toEqual(['warning', 'warning', 'error']);
+  });
+
+  test('sanitiza quebras de linha, caracteres de controle e escapa Markdown em erros', async () => {
+    expect(sanitizarTextoLog('erro\r\n::error::fake\x1b[31m\x00fim')).toBe('erro ::error::fakefim');
+    expect(escaparMarkdown('falha | [link](https://x) *bold*\n# titulo')).toBe(
+      'falha \\| \\[link\\]\\(https://x\\) \\*bold\\* \\# titulo'
+    );
+    const logs: string[] = [];
+    const { opcoes } = cenario(
+      { agecom: new Error('linha1\r\nlinha2\x07'), ara: coletaReal('ara') },
+      { log: (s) => logs.push(s) }
+    );
+    const res = await sincronizar(opcoes);
+    expect(res.fontes[0].erro).toBe('linha1 linha2');
+    expect(logs.some((l) => l.includes('\r') || l.includes('\x07'))).toBe(false);
   });
 });

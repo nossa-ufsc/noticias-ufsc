@@ -11,7 +11,16 @@ function config() {
   const url = process.env.EVENTS_ADMIN_URL;
   const token = process.env.EVENTS_ADMIN_TOKEN;
   if (!url || !token) throw new Error('EVENTS_ADMIN_URL e EVENTS_ADMIN_TOKEN são obrigatórios para gravar.');
-  return { url, token };
+  let parsed: URL;
+  try {
+    parsed = new URL(url);
+  } catch {
+    throw new Error('EVENTS_ADMIN_URL inválida.');
+  }
+  if (parsed.protocol !== 'https:') {
+    throw new Error('EVENTS_ADMIN_URL deve usar HTTPS.');
+  }
+  return { url: parsed.toString(), token };
 }
 
 async function chamar(body: Record<string, unknown>): Promise<string> {
@@ -20,6 +29,7 @@ async function chamar(body: Record<string, unknown>): Promise<string> {
     method: 'POST',
     headers: { 'x-admin-token': token, 'content-type': 'application/json' },
     body: JSON.stringify(body),
+    redirect: 'error',
     signal: AbortSignal.timeout(120_000),
   });
   const json = (await res.json().catch(() => ({}))) as Resposta;

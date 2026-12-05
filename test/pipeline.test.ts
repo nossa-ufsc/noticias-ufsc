@@ -7,7 +7,7 @@ import { classificar, limparTags } from '../src/lib/categorias.js';
 import { toInterval } from '../src/lib/dates.js';
 import { htmlParaTexto } from '../src/lib/html.js';
 import { dateProp, parseEvents, text, textList, unescapeText } from '../src/lib/ical.js';
-import { idDoUid, melhorImagem, normalizarEvento } from '../src/lib/normalize.js';
+import { idDoUid, MAX_URL_LENGTH, melhorImagem, normalizarEvento, normalizarUrl } from '../src/lib/normalize.js';
 import { validarLote } from '../src/lib/validate.js';
 import { FONTES } from '../src/sources/index.js';
 
@@ -143,5 +143,37 @@ describe('normalize', () => {
     expect(() => validarLote([...rows, rows[0]], stats)).toThrow(/duplicado/);
     expect(() => validarLote([], [{ ...stats[0], selecionados: 0 }])).toThrow(/nenhum evento futuro/);
     expect(() => validarLote(rows, [...stats, { ...stats[0], fonte: 'ara', totalNoFeed: 0 }])).toThrow(/feed ara sem nenhum VEVENT/);
+  });
+
+  test('normalizarUrl e validarLote rejeitam URLs inseguras em image_url, info_url e ticket_url', () => {
+    expect(normalizarUrl('http://noticias.ufsc.br/event/a', { permitirHttp: true, hosts: ['ufsc.br'] })).toBe(
+      'https://noticias.ufsc.br/event/a'
+    );
+    expect(normalizarUrl('https://noticias.ufsc.br:443/event/a', { hosts: ['ufsc.br'] })).toBe(
+      'https://noticias.ufsc.br/event/a'
+    );
+    expect(normalizarUrl('https://user:pass@noticias.ufsc.br/event/a', { hosts: ['ufsc.br'] })).toBeNull();
+    expect(normalizarUrl('https://noticias.ufsc.br:8080/event/a', { hosts: ['ufsc.br'] })).toBeNull();
+    expect(normalizarUrl(`https://noticias.ufsc.br/${'a'.repeat(MAX_URL_LENGTH)}`, { hosts: ['ufsc.br'] })).toBeNull();
+    expect(normalizarUrl('https://127.0.0.1/tickets', { bloquearLocal: true })).toBeNull();
+    expect(normalizarUrl('https://[::1]/tickets', { bloquearLocal: true })).toBeNull();
+    expect(normalizarUrl('https://localhost/tickets', { bloquearLocal: true })).toBeNull();
+    expect(normalizarUrl('https://printer.local/tickets', { bloquearLocal: true })).toBeNull();
+    expect(normalizarUrl('http://inscricoes.ufsc.br/x', { bloquearLocal: true })).toBeNull();
+
+    const rows = agecom.map((e) => normalizarEvento(e, FONTES.agecom, AGORA)).filter((s) => s.ok).map((s) => s.row);
+    const stats = [{ fonte: 'agecom' as const, totalNoFeed: agecom.length, selecionados: rows.length, ignorados: {}, erros: [] }];
+    expect(() => validarLote([{ ...rows[0], info_url: 'http://noticias.ufsc.br/x' }, ...rows.slice(1)], stats)).toThrow(
+      /info_url inválida/
+    );
+    expect(() => validarLote([{ ...rows[0], ticket_url: 'https://localhost/x' }, ...rows.slice(1)], stats)).toThrow(
+      /ticket_url inválida/
+    );
+    expect(() => validarLote([{ ...rows[0], ticket_url: 'https://user@example.com/x' }, ...rows.slice(1)], stats)).toThrow(
+      /ticket_url inválida/
+    );
+    expect(() => validarLote([{ ...rows[0], image_url: 'https://noticias.ufsc.br:8080/a.png' }, ...rows.slice(1)], stats)).toThrow(
+      /image_url inválida/
+    );
   });
 });

@@ -23,7 +23,7 @@ import { appendFile, mkdir, readFile, writeFile } from 'node:fs/promises';
 import { podarEventos, upsertEventos } from './lib/admin.js';
 import { coletarFonte } from './lib/coleta.js';
 import { alertas, montarSnapshot, type Alerta, type Snapshot } from './lib/snapshot.js';
-import { sincronizar } from './lib/sync.js';
+import { escaparMarkdown, sanitizarTextoLog, sincronizar } from './lib/sync.js';
 import type { SourceId } from './lib/types.js';
 import { FONTES, FONTES_PADRAO } from './sources/index.js';
 
@@ -79,7 +79,7 @@ async function lerSnapshotAnterior() {
 
 /** Anotação do GitHub Actions (aparece no resumo do run); fora do Actions, linha comum. */
 function anotar(a: Alerta) {
-  const texto = a.texto.replace(/\r?\n/g, ' ');
+  const texto = sanitizarTextoLog(a.texto);
   if (process.env.GITHUB_ACTIONS === 'true') console.log(`::${a.nivel}::${texto}`);
   else console.log(`${a.nivel === 'error' ? '✖' : '⚠'} ${texto}`);
 }
@@ -92,10 +92,10 @@ async function resumoDoJob(snap: Snapshot, alertasDoRun: Alerta[]) {
     '|---|---|---|---|---|---|',
     ...snap.fontes.map(
       (f) =>
-        `| ${f.fonte} | ${f.status} | ${f.modo ?? '—'} | ${f.selecionados ?? '—'} | ${f.ultimoSucesso ?? 'nunca'} | ${(f.erro ?? '').replace(/\|/g, '\\|').slice(0, 200)} |`
+        `| ${f.fonte} | ${f.status} | ${f.modo ?? '—'} | ${f.selecionados ?? '—'} | ${f.ultimoSucesso ?? 'nunca'} | ${escaparMarkdown(sanitizarTextoLog(f.erro ?? '').slice(0, 200))} |`
     ),
     '',
-    ...alertasDoRun.map((a) => `- **${a.nivel}**: ${a.texto}`),
+    ...alertasDoRun.map((a) => `- **${a.nivel}**: ${escaparMarkdown(a.texto)}`),
   ];
   await appendFile(arquivo, `${linhas.join('\n')}\n`);
 }
@@ -146,6 +146,6 @@ if (args.cmd !== 'eventos') {
 try {
   process.exitCode = await cmdEventos(args);
 } catch (e) {
-  console.error(`✖ ${e instanceof Error ? e.message : e}`);
+  console.error(`✖ ${sanitizarTextoLog(e instanceof Error ? e.message : String(e))}`);
   process.exit(1);
 }

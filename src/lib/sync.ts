@@ -39,7 +39,19 @@ export type OpcoesSync = {
 
 export type ResultadoSync = { fontes: ResultadoFonte[]; erroPoda: string | null };
 
-const msg = (e: unknown) => (e instanceof Error ? e.message : String(e));
+export function sanitizarTextoLog(s: string): string {
+  return s
+    .replace(/\x1b\[[0-9;]*[A-Za-z]/g, '')
+    .replace(/[\r\n]+/g, ' ')
+    .replace(/[\x00-\x1f\x7f-\x9f]/g, '')
+    .trim();
+}
+
+export function escaparMarkdown(s: string): string {
+  return sanitizarTextoLog(s).replace(/([\\`*_{}[\]()#+\-!|<>~])/g, '\\$1');
+}
+
+const msg = (e: unknown) => sanitizarTextoLog(e instanceof Error ? e.message : String(e));
 
 export async function sincronizar(o: OpcoesSync): Promise<ResultadoSync> {
   const log = o.log ?? console.log;
@@ -60,7 +72,7 @@ export async function sincronizar(o: OpcoesSync): Promise<ResultadoSync> {
         `   ${c.stats.totalNoFeed} no feed${c.modo === 'ical' ? '' : ` (via ${c.modo === 'arquivo' ? 'arquivo /event/' : 'widget'}, parcial)`} | ` +
           `${c.stats.selecionados} selecionados | ignorados ${JSON.stringify(c.stats.ignorados)}`
       );
-      for (const e of c.stats.erros) log(`   ⚠ ${e}`);
+      for (const e of c.stats.erros) log(`   ⚠ ${sanitizarTextoLog(e)}`);
       validarLote(c.rows, [c.stats]);
       r.rows = [...c.rows].sort((a, b) => a.start_date.localeCompare(b.start_date));
       r.ok = true;

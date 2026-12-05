@@ -12,15 +12,19 @@ import type { IcalEvent, IcalProp } from './ical.js';
 
 export type LinkEvento = { postId: string; url: string };
 
+/** Teto de links de eventos extraídos de uma única página (widget ou arquivo). */
+export const MAX_LINKS_POR_PAGINA = 100;
+
 /**
  * Links das páginas de evento listados no(s) widget(s) de agenda, um por post (eventos
  * recorrentes aparecem uma vez por ocorrência; fica a primeira, que é a mais próxima).
  * Só aceita links do mesmo host da página.
  */
-export function linksDoWidget(html: string, host: string): LinkEvento[] {
+export function linksDoWidget(html: string, host: string, maxLinks = MAX_LINKS_POR_PAGINA): LinkEvento[] {
   const $ = cheerio.load(html);
   const porPost = new Map<string, string>();
   $('.ai1ec-agenda-widget-view .ai1ec-event').each((_, el) => {
+    if (porPost.size >= maxLinks) return false;
     const id = /\bai1ec-event-id-(\d+)\b/.exec($(el).attr('class') ?? '')?.[1];
     const href = $(el).find('a.ai1ec-load-event').first().attr('href');
     if (!id || !href || porPost.has(id)) return;
@@ -41,11 +45,12 @@ export function linksDoWidget(html: string, host: string): LinkEvento[] {
  * na ordem da página. O arquivo é ordenado por publicação, do mais novo ao mais
  * antigo — cobre a agenda além dos ~10 dias do widget. Só aceita o mesmo host.
  */
-export function linksDoArquivo(html: string, host: string): LinkEvento[] {
+export function linksDoArquivo(html: string, host: string, maxLinks = MAX_LINKS_POR_PAGINA): LinkEvento[] {
   const $ = cheerio.load(html);
   const vistos = new Set<string>();
   const links: LinkEvento[] = [];
   $('a[href]').each((_, el) => {
+    if (links.length >= maxLinks) return false;
     try {
       const u = new URL($(el).attr('href') ?? '');
       const slug = /^\/event\/([^/]+)\/?$/.exec(u.pathname)?.[1];

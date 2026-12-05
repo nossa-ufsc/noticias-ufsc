@@ -2,6 +2,7 @@
 // nunca envenena o banco). A Edge Function revalida linha a linha; aqui pegamos o
 // que indica feed quebrado como um todo.
 
+import { normalizarUrl } from './normalize.js';
 import type { PipelineStats, UfscEventRow } from './types.js';
 
 export function validarLote(rows: UfscEventRow[], stats: PipelineStats[]): void {
@@ -28,7 +29,15 @@ export function validarLote(rows: UfscEventRow[], stats: PipelineStats[]): void 
       problemas.push(`${r.source_id}: data inválida`);
     }
     if (r.end_date < r.start_date) problemas.push(`${r.source_id}: fim antes do início`);
-    if (r.image_url !== '' && !/^https?:\/\//.test(r.image_url)) problemas.push(`${r.source_id}: image_url inválida`);
+    if (r.image_url !== '' && !normalizarUrl(r.image_url, { bloquearLocal: true })) {
+      problemas.push(`${r.source_id}: image_url inválida`);
+    }
+    if (r.info_url !== null && !normalizarUrl(r.info_url, { bloquearLocal: true })) {
+      problemas.push(`${r.source_id}: info_url inválida`);
+    }
+    if (r.ticket_url !== null && !normalizarUrl(r.ticket_url, { bloquearLocal: true })) {
+      problemas.push(`${r.source_id}: ticket_url inválida`);
+    }
   }
 
   // Se mais de 30% das linhas vieram sem imagem própria ou sem descrição, o feed mudou de forma.
