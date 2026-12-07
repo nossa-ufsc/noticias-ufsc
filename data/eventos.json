@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-06T18:13:03.325Z",
+  "geradoEm": "2026-12-07T09:13:03.300Z",
   "fontes": [
     {
       "fonte": "agecom",
@@ -7,11 +7,11 @@
       "modo": "arquivo",
       "completa": false,
       "erro": null,
-      "ultimoSucesso": "2026-12-06T18:13:03.325Z",
+      "ultimoSucesso": "2026-12-07T09:13:03.300Z",
       "totalNoFeed": 53,
-      "selecionados": 13,
+      "selecionados": 12,
       "ignorados": {
-        "ja-passou": 40
+        "ja-passou": 41
       },
       "erros": []
     },
@@ -21,7 +21,7 @@
       "modo": "arquivo",
       "completa": false,
       "erro": null,
-      "ultimoSucesso": "2026-12-06T18:13:03.325Z",
+      "ultimoSucesso": "2026-12-07T09:13:03.300Z",
       "totalNoFeed": 15,
       "selecionados": 1,
       "ignorados": {
@@ -31,22 +31,6 @@
     }
   ],
   "eventos": [
-    {
-      "source_id": "agecom:299249",
-      "name": "Espetáculo: ‘Amor e informação’",
-      "start_date": "2026-12-05T23:00:00.000Z",
-      "end_date": "2026-12-05T23:15:00.000Z",
-      "location": "Teatro Carmen Fossari",
-      "campus": "florianopolis",
-      "image_url": "https://noticias.ufsc.br/files/2026/12/amoreinformacao_cartaz.jpeg",
-      "ticket_url": null,
-      "info_url": "https://noticias.ufsc.br/event/espetaculo-amor-e-informacao/",
-      "description": "A Oficina Permanente de Teatro (OPT) do Departamento Artístico e Cultural (DAC) da Universidade Federal de Santa Catarina (UFSC) apresenta nos dias 5 e 6 de dezembro (sábado e domingo), a partir das 20h, no Teatro Carmen Fossari, o espetáculo Amor e informação, da dramaturga britânica Caryl Churchill. O espetáculo é a montagem de encerramento de 2026 das atividades da OPT. A adaptação e a direção são de Henrique Ungaretti.\n\nA apresentação encerra também a programação que celebrou em 2026 o cinquentenário do Grupo Pesquisa Teatro Novo. Criada por Carmen Fossari e ministrada por integrantes do Grupo, a OPT firmou-se como uma tradicional porta de entrada para a formação de atores e atrizes de teatro em Florianópolis.\n\nComposta por 25 cenas, a montagem explora as contradições das relações humanas em um mundo atravessado pelo excesso de informação. Segredos, desejos, lembranças, relações virtuais e dificuldades de comunicação compõem um mosaico de situações que transitam entre o cotidiano e o absurdo.\n\nServiço\n\nEspetáculo: Amor e informação\n\nDatas: 5 e 6 de dezembro de 2026\n\nHorário: 20h\n\nLocal: Teatro Carmen Fossari, bairro Trindade, Florianópolis\n\nQuanto: Entrada franca (Solicita-se ao público que chegue com 15 minutos de antecedência)\n\nClassificação indicativa: Recomendado para maiores de 18 anos\n\nMais informações: Instagram: https://www.instagram.com/oficinapermanente/",
-      "tags": [],
-      "category": "cultura",
-      "is_free": null,
-      "is_all_day": false
-    },
     {
       "source_id": "agecom:299185",
       "name": "Celebração: UFSC 66 anos",
