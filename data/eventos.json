@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-08T09:13:03.393Z",
+  "geradoEm": "2026-12-08T18:13:04.115Z",
   "fontes": [
     {
       "fonte": "agecom",
@@ -7,11 +7,11 @@
       "modo": "arquivo",
       "completa": false,
       "erro": null,
-      "ultimoSucesso": "2026-12-08T09:13:03.393Z",
+      "ultimoSucesso": "2026-12-08T18:13:04.115Z",
       "totalNoFeed": 53,
-      "selecionados": 13,
+      "selecionados": 12,
       "ignorados": {
-        "ja-passou": 40
+        "ja-passou": 41
       },
       "erros": []
     },
@@ -21,7 +21,7 @@
       "modo": "arquivo",
       "completa": false,
       "erro": null,
-      "ultimoSucesso": "2026-12-08T09:13:03.393Z",
+      "ultimoSucesso": "2026-12-08T18:13:04.115Z",
       "totalNoFeed": 15,
       "selecionados": 1,
       "ignorados": {
@@ -86,28 +86,6 @@
       "category": "academico",
       "is_free": true,
       "is_all_day": true
-    },
-    {
-      "source_id": "agecom:298873",
-      "name": "Palestra: Construção e desconstrução do diagnóstico da doença de Lyme",
-      "start_date": "2026-12-07T17:00:00.000Z",
-      "end_date": "2026-12-07T17:15:00.000Z",
-      "location": "Auditório do Centro de Filosofia e Ciências Humanas (CFH)",
-      "campus": "florianopolis",
-      "image_url": "https://noticias.ufsc.br/files/2026/11/cartazdivulga.png",
-      "ticket_url": null,
-      "info_url": "https://noticias.ufsc.br/event/palestra-construcao-e-desconstrucao-do-diagnostico-da-doenca-de-lyme/",
-      "description": "O Núcleo de Ecologia Humana e Sociologia da Saúde (ECOS) e o Programa de Pós-Graduação em Sociologia e Ciência Política (PPGSP) da Universidade Federal de Santa Catarina (UFSC) realizam um evento conjunto no dia 7 de dezembro, às 14h, no Auditório do Centro de Filosofia e Ciências Humanas (CFH). As atividades serão a palestra Construção e desconstrução do diagnóstico da doença de Lyme: um contexto de controvérsia científica e social e o lançamento do website Navegando a pandemia: um guia interativo sobre a Covid-19 no Brasil. A inscrição gratuita dá direito a certificado de 4 horas, e deve ser feita pelo formulário.\n\nA palestra será ministrada pela professora Costanza Puppo, da Universidade Lumière Lyon 2, que irá abordar as controvérsias científicas e sociais em torno do diagnóstico da doença de Lyme, desde uma perspectiva dos Estudos de Ciência e Tecnologia (STS).\n\nO lançamento do website será apresentado pelas professoras Isaura Ferrari e Marcia Grisotti, da UFSC, que irão mostrar o resultado de um ano de projeto conduzido no mapeamento de uma rede de atores no contexto de controvérsias científicas da pandemia de Covid-19 no Brasil.\n\nMais informações no pelo Instagram ou pelo e-mail ufscecos@gmail.com.",
-      "tags": [
-        "palestra",
-        "centro de filosofia e ciências humanas (cfh)",
-        "doença lyme",
-        "lançamento de website",
-        "núcleo de ecologia humana e sociologia da saúde (ecos)"
-      ],
-      "category": "palestra",
-      "is_free": null,
-      "is_all_day": false
     },
     {
       "source_id": "agecom:298665",
