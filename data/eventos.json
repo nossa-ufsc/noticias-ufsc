@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-08T18:13:04.115Z",
+  "geradoEm": "2026-12-09T09:13:03.388Z",
   "fontes": [
     {
       "fonte": "agecom",
@@ -7,11 +7,11 @@
       "modo": "arquivo",
       "completa": false,
       "erro": null,
-      "ultimoSucesso": "2026-12-08T18:13:04.115Z",
+      "ultimoSucesso": "2026-12-09T09:13:03.388Z",
       "totalNoFeed": 53,
-      "selecionados": 12,
+      "selecionados": 9,
       "ignorados": {
-        "ja-passou": 41
+        "ja-passou": 44
       },
       "erros": []
     },
@@ -21,7 +21,7 @@
       "modo": "arquivo",
       "completa": false,
       "erro": null,
-      "ultimoSucesso": "2026-12-08T18:13:04.115Z",
+      "ultimoSucesso": "2026-12-09T09:13:03.388Z",
       "totalNoFeed": 15,
       "selecionados": 1,
       "ignorados": {
@@ -31,87 +31,6 @@
     }
   ],
   "eventos": [
-    {
-      "source_id": "agecom:299185",
-      "name": "Celebração: UFSC 66 anos",
-      "start_date": "2026-12-07T03:00:00.000Z",
-      "end_date": "2026-12-08T02:59:59.000Z",
-      "location": "UFSC - Campus Trindade",
-      "campus": "florianopolis",
-      "image_url": "https://noticias.ufsc.br/files/2026/12/escola-port%C3%A1til-1024x683.jpeg",
-      "ticket_url": null,
-      "info_url": "https://noticias.ufsc.br/event/celebracao-ufsc-66-anos/",
-      "description": "A Universidade Federal de Santa Catarina (UFSC) celebra 66 anos de fundação com espetáculos teatrais e apresentações musicais entre os dias 7 e 18 de dezembro. No dia do aniversário, 18 de dezembro, o Coral da UFSC apresenta Gerações: a força que vem do canto com clássicos da canção ao folclore e à música popular. A participação é gratuita, aberta à comunidade universitária e ao público em geral. A iniciativa é da Secretaria de Cultura e Arte (SeCArte), em parceria com o Departamento Artístico Cultural (DAC) e o Curso de Graduação em Artes Cênicas.\n\nAs comemorações começam na segunda-feira, 7 de dezembro, com a Mostra de Artes Cênicas, que reúne apresentações das disciplinas ofertadas neste semestre, além de projetos de pesquisa e extensão do Curso de Graduação em Artes Cênicas da UFSC. Ao longo da semana, serão apresentados os espetáculos O Papel de Parede Amarelo, O Santo e a Porca, Retrato de Nós: Contado por Nós e Simpatia.\n\nNa semana seguinte, a partir de 15 de dezembro, o DAC recebe as atrações no Teatro Carmen Fossari. Às 19h, será apresentado o espetáculo de encerramento do ano da Escola Portátil de Música de Florianópolis. A apresentação traz um repertório rico e diversificado da música brasileira, reunindo arranjos instrumentais e canções em ritmos como choro, baião, samba e samba-canção, entre outros gêneros.\n\nNo dia 16 de dezembro, às 20h, a banda catarinense John Bala Jones realiza um show com releituras de músicas autorais, incorporando novos elementos musicais e participações de convidados. Com forte influência do rock, funk, soul, rap, samba e de diversos ritmos brasileiros, o grupo construiu uma sonoridade contagiante e autêntica, que une diferentes referências da música popular em apresentações marcadas pela energia e pela diversidade musical. Os ingressos são gratuitos e limitados, com retirada antecipada pela plataforma Sympla.\n\nNa quinta-feira, 17 de dezembro, o teatro recebe o espectáculo Eu, Zumbi, protagonizado por Cristiano Mariano. Na montagem, um morto-vivo sobe ao palco para fazer humor ácido sobre a vida, ou sobre a falta dela, em uma apresentação que combina crítica, ironia e reflexão.\n\nEm seguida, ocorre a apresentação final de Corpo Sonoro, um laboratório de pesquisa e prática em música corporal conduzido pela artista Tatiana Zassou. Desenvolvido no âmbito do programa Colarte da UFSC em 2026, o projeto reúne experimentações sonoras e corporais que exploram o corpo como instrumento musical e meio de expressão artística.\n\nEncerrando a noite, às 19h30, na Igrejinha da UFSC, o projeto Igrejinha Musical apresenta o recital Marinheiros: Viagem em Alto-Mar. O espetáculo reúne canções e poemas inspirados no universo marítimo, interpretados por Eduardo Bassani e Renan Adão, músicos de Florianópolis, em uma apresentação para piano, violino e voz que convida o público a embarcar em uma viagem musical pelos mares da imaginação.\n\nA programação encerra na sexta-feira, 18 de dezembro, aniversário da Universidade Federal de Santa Catarina com a apresentação do espetáculo Gerações: a força que vem do canto, do Coral da UFSC, às 19h, no Teatro Carmen Fossari.\n\nO grupo apresenta um repertório que celebra a memória e a conexão entre diferentes gerações por meio da música. De clássicos da canção ao folclore e à música popular, a apresentação evidencia a força do canto coletivo como espaço de acolhimento, renovação e encontro. Mais do que um concerto, o espetáculo é um convite à reflexão sobre a capacidade da arte de unir pessoas, transformar realidades e projetar novos horizontes para o futuro.\n\n“É uma grande alegria comemorar o aniversário da UFSC com Arte, mostrando que a nossa universidade tem um papel importante na Cultura de Santa Catarina. A UFSC é uma universidade de excelência, não só na ciência, mas também nas suas produções artístico-culturais”, destaca a secretária de Cultura e Arte da UFSC, professora Maria de Lourdes Alves Borges.\n\nA programação completa está disponível no aniversario.ufsc.br.",
-      "tags": [
-        "apresentação",
-        "apresentação musical",
-        "atrações culturais",
-        "comemoração",
-        "evento comemorativo",
-        "exposição",
-        "musical",
-        "show musical",
-        "teatro",
-        "colarte",
-        "coral da ufsc",
-        "curso de graduação em artes cênicas",
-        "departamento artístico-cultural (dac)",
-        "escola portátil de música de florianópolis",
-        "igrejinha da ufsc",
-        "igrejinha musical",
-        "john bala jones",
-        "secretaria de cultura arte e esporte (secarte)",
-        "teatro carmen fossari"
-      ],
-      "category": "curso",
-      "is_free": true,
-      "is_all_day": true
-    },
-    {
-      "source_id": "agecom:298930",
-      "name": "Encontro de Políticas Linguísticas Educacionais (EPLE)",
-      "start_date": "2026-12-07T03:00:00.000Z",
-      "end_date": "2026-12-08T02:59:59.000Z",
-      "location": "YouTube PoLiTicas",
-      "campus": "florianopolis",
-      "image_url": "https://noticias.ufsc.br/files/2026/11/capa-III-EPLE-1024x576.jpg",
-      "ticket_url": null,
-      "info_url": "https://noticias.ufsc.br/event/encontro-de-politicas-linguisticas-educacionais-eple/",
-      "description": "O III Encontro de Políticas Linguísticas Educacionais (EPLE) será realizado entre os dias 7 e 10 de dezembro, em formato on-line e com participação gratuita. Com o tema Sul Global: alianças, potências e inovações, o evento reunirá pesquisadores, professores e demais interessados nas relações entre multilinguismo, educação e políticas linguísticas.\n\nA terceira edição do encontro propõe uma reflexão coletiva sobre os desafios contemporâneos das políticas linguísticas educacionais no Sul Global, considerando questões como repertórios linguísticos, práticas educativas, justiça linguística e gestão das línguas nos sistemas de ensino. A programação será orientada por abordagens críticas, dialógicas e decoloniais, promovendo o intercâmbio de pesquisas, experiências e perspectivas.\n\nAs atividades serão transmitidas ao vivo pelo canal do grupo PoLiTicas no YouTube e incluem duas conferências, quatro mesas-redondas e quatro grupos de trabalho, com a participação de pesquisadores de diferentes instituições nacionais e internacionais. A conferência de abertura, no dia 7 de dezembro, às 9h, será ministrada por Ofélia García, da City University of New York, com o tema Para além do monolinguismo escolar: translinguismo e inovação nas políticas linguísticas educacionais. Já a conferência de encerramento, no dia 9 de dezembro, às 19h, contará com Sinfree Makoni, da Pennsylvania State University, que abordará o tema (Des)inventando línguas: uma perspectiva decolonial.\n\nA programação também contempla debates sobre multilinguismo e práticas educativas; políticas linguísticas, currículo e gestão da linguagem na educação; pesquisa e diversidade linguística no Sul Global; além das relações entre linguagem, território e justiça linguística. O último grupo de trabalho, dedicado ao tema Fronteiras, mobilidade e internacionalização na educação linguística, será realizado no dia 10 de dezembro, às 13h.\n\nParticipação gratuita e on-line. Todas as atividades serão transmitidas pelo YouTube, nos horários indicados na programação. Mais informações e programação completa estão disponíveis no site Políticas linguísticas.",
-      "tags": [
-        "eple",
-        "evento online",
-        "políticas"
-      ],
-      "category": "academico",
-      "is_free": true,
-      "is_all_day": true
-    },
-    {
-      "source_id": "agecom:298665",
-      "name": "Webinário: TransForma – FormaTrans",
-      "start_date": "2026-12-07T22:00:00.000Z",
-      "end_date": "2026-12-08T00:00:00.000Z",
-      "location": "/transmissão On-line",
-      "campus": "florianopolis",
-      "image_url": "https://noticias.ufsc.br/files/2026/11/FormaTrans.png",
-      "ticket_url": null,
-      "info_url": "https://noticias.ufsc.br/event/webinario-transforma-formatrans/",
-      "description": "A Universidade Federal de Santa Catarina (UFSC), por meio do MentalTrans – Laboratório de Pesquisas, Tecnologias e Inovação em Enfermagem Psiquiátrica, Atenção Psicossocial e Transgeneridades, em parceria com o Instituto Federal da Bahia (IFBA), promove o Webinário TransForma – FormaTrans de 7 a 11 de dezembro de 2026, das 19h às 21h. As inscrições são gratuitas e podem ser feitas pelo formulário on-line.\n\nO evento será realizado na modalidade on-line, com transmissão pelo YouTube. O público-alvo são profissionais e trabalhadores do Sistema Único de Saúde (SUS), estudantes de graduação e pós-graduação da área da saúde, docentes, pesquisadores, gestores, integrantes de movimentos sociais e demais interessados na saúde da população trans e intersexo. Será fornecido certificado de 10 horas de participação para quem estiver ao vivo no chat no evento.\n\nO webnário reunirá especialistas de diferentes regiões do Brasil para debater temas fundamentais à qualificação da atenção integral à saúde da população trans e intersexo no Sistema Único de Saúde (SUS). Ao longo de cinco encontros, serão abordados temas como redes de atenção à saúde; saúde bucal; saúde mental; hormonização; cuidados clínicos; saúde de crianças e adolescentes trans; saúde da população intersexo; e exames por imagem e terapias com radiação.\n\nA iniciativa busca promover o intercâmbio de conhecimentos, ampliar o diálogo entre diferentes áreas profissionais e contribuir para a construção de práticas de cuidado qualificadas, inclusivas e comprometidas com os direitos humanos, a diversidade e a integralidade da atenção à saúde.\n\nPara se inscrever, acesse aqui.\n\nPara acompanhar o evento pelo Youtube, acesse aqui.\n\nMais informações no Instagram.",
-      "tags": [
-        "webinar",
-        "atenção psicossocial",
-        "intersexo",
-        "mentaltrans",
-        "população trans",
-        "sistema único de saúde",
-        "sus",
-        "transgeneridades"
-      ],
-      "category": "palestra",
-      "is_free": true,
-      "is_all_day": false
-    },
     {
       "source_id": "agecom:299018",
       "name": "Colóquio Internacional de Drama Indiano Contemporâneo",
