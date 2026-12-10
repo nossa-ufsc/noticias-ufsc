@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-09T18:13:04.213Z",
+  "geradoEm": "2026-12-10T09:13:04.449Z",
   "fontes": [
     {
       "fonte": "agecom",
@@ -7,11 +7,11 @@
       "modo": "arquivo",
       "completa": false,
       "erro": null,
-      "ultimoSucesso": "2026-12-09T18:13:04.213Z",
+      "ultimoSucesso": "2026-12-10T09:13:04.449Z",
       "totalNoFeed": 53,
-      "selecionados": 9,
+      "selecionados": 7,
       "ignorados": {
-        "ja-passou": 44
+        "ja-passou": 46
       },
       "erros": []
     },
@@ -21,7 +21,7 @@
       "modo": "arquivo",
       "completa": false,
       "erro": null,
-      "ultimoSucesso": "2026-12-09T18:13:04.213Z",
+      "ultimoSucesso": "2026-12-10T09:13:04.449Z",
       "totalNoFeed": 15,
       "selecionados": 1,
       "ignorados": {
@@ -31,46 +31,6 @@
     }
   ],
   "eventos": [
-    {
-      "source_id": "agecom:299018",
-      "name": "Colóquio Internacional de Drama Indiano Contemporâneo",
-      "start_date": "2026-12-08T03:00:00.000Z",
-      "end_date": "2026-12-09T02:59:59.000Z",
-      "location": "Sala Machado de Assis, no bloco B do Centro de Comunicação e Expressão (CCE)",
-      "campus": "florianopolis",
-      "image_url": "https://noticias.ufsc.br/files/2026/11/PROGRAMA%C3%87%C3%83O-5-1-1024x717.png",
-      "ticket_url": null,
-      "info_url": "https://noticias.ufsc.br/event/coloquio-internacional-de-drama-indiano-contemporaneo/",
-      "description": "O Núcleo de Estudos em Encenação Teatral e Escrita Dramática (NEEDRAM/UFSC) realiza, nos dias 8 e 9 de dezembro, a segunda edição da série Colóquios Internacionais, desta vez dedicada ao tema Drama Indiano Contemporâneo. O evento é voltado a estudantes, pesquisadores e à comunidade acadêmica e artística interessada nas discussões sobre dramaturgia e teatro indiano contemporâneo.\n\nO Colóquio será realizado das 8h30 às 17h30, em formato híbrido, com atividades presenciais na Sala Machado de Assis, localizada no bloco B do Centro de Comunicação e Expressão (CCE), no campus Trindade da Universidade Federal de Santa Catarina (UFSC), e com participação on-line, por meio de link que será disponibilizado posteriormente. Os participantes terão direito a certificado de 20 horas.\n\nA iniciativa busca promover o intercâmbio de conhecimentos e ampliar o diálogo acadêmico e artístico sobre a produção dramática indiana contemporânea, reunindo pessoas interessadas no estudo e na reflexão sobre o teatro e a dramaturgia. As inscrições são gratuitas e devem ser realizadas por meio de formulário on-line: Clique aqui para realizar sua inscrição\n\nMais informações: needram.ufsc@gmail.com",
-      "tags": [
-        "colóquio",
-        "centro de comunicação e expressão (cce)"
-      ],
-      "category": "palestra",
-      "is_free": true,
-      "is_all_day": true
-    },
-    {
-      "source_id": "agecom:299127",
-      "name": "4ª Mostra Catarina Fantástica",
-      "start_date": "2026-12-08T18:00:00.000Z",
-      "end_date": "2026-12-08T23:00:00.000Z",
-      "location": "auditório Elke Hering",
-      "campus": "florianopolis",
-      "image_url": "https://noticias.ufsc.br/files/2026/12/WhatsApp-Image-2026-11-28-at-18.21.27.jpeg",
-      "ticket_url": null,
-      "info_url": "https://noticias.ufsc.br/event/4a-mostra-catarina-fantastica/",
-      "description": "A 4ª Mostra Catarina Fantástica traz ao Campus da Universidade Federal de Santa Catarina (UFSC), no dia 8 de dezembro, uma palestra sobre o cinema irlandês de terror e um minicurso de curadoria de filmes para festivais de cinema independente. As atividades contam com o apoio do curso de Cinema da UFSC e serão realizadas a partir das 15h, de forma gratuita, no auditório Elke Hering da Biblioteca Central (BU/UFSC), em Florianópolis.\n\nA programação recebe presença de Sanio Santos da Silva, professor da Universidade do Estado da Bahia e líder do Grupo de Estudos e Pesquisas sobre Cinema Irlandês Contemporâneo. Silva dedicou sua carreira aos filmes irlandeses e as interfaces entre literatura e cinema. O professor lançou o livro Na raiz de todos os males: terror doméstico no século XXI. A obra dialoga com as investigações sobre as manifestações contemporâneas do horror.\n\nEm sequência, a pesquisadora Yasmine Evaristo, de Belo Horizonte (MG), compartilha ideias, experiências e provocações sobre curadoria, representatividade e linguagem do cinema. Na oficina serão abordados o papel da curadoria para além de escolha de filmes; a criação de uma linha curatorial com identidade; critérios de seleção, diversidade, ética e viabilidade, escrita de textos curatoriais e mediação com o público e consultoria sensível e relação com realizadores, públicos e território.\n\nOutras informações no perfil da 4ª Mostra Catarina Fantástica no Instagram.",
-      "tags": [
-        "apresentação",
-        "bu/ufsc",
-        "cinema gratuito",
-        "mostra catarina fantástica"
-      ],
-      "category": "cultura",
-      "is_free": true,
-      "is_all_day": false
-    },
     {
       "source_id": "agecom:299086",
       "name": "Encontro de Consumidores(as) da Grande Florianópolis",
