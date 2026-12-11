@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-10T18:13:03.301Z",
+  "geradoEm": "2026-12-11T09:13:03.513Z",
   "fontes": [
     {
       "fonte": "agecom",
@@ -7,11 +7,11 @@
       "modo": "arquivo",
       "completa": false,
       "erro": null,
-      "ultimoSucesso": "2026-12-10T18:13:03.301Z",
-      "totalNoFeed": 53,
+      "ultimoSucesso": "2026-12-11T09:13:03.513Z",
+      "totalNoFeed": 52,
       "selecionados": 7,
       "ignorados": {
-        "ja-passou": 46
+        "ja-passou": 45
       },
       "erros": []
     },
@@ -21,7 +21,7 @@
       "modo": "arquivo",
       "completa": false,
       "erro": null,
-      "ultimoSucesso": "2026-12-10T18:13:03.301Z",
+      "ultimoSucesso": "2026-12-11T09:13:03.513Z",
       "totalNoFeed": 15,
       "selecionados": 1,
       "ignorados": {
@@ -61,29 +61,6 @@
       "is_all_day": false
     },
     {
-      "source_id": "agecom:297360",
-      "name": "Clube de Leitura dos Horrores: ‘Candyman’",
-      "start_date": "2026-12-10T21:30:00.000Z",
-      "end_date": "2026-12-10T22:30:00.000Z",
-      "location": "Sala 211/LEC - Bloco D - Centro de Comunicação e Expressão (CCE)",
-      "campus": "florianopolis",
-      "image_url": "https://noticias.ufsc.br/files/2026/10/Leitura_dos_Horrores_Candyman.jpg",
-      "ticket_url": null,
-      "info_url": "https://noticias.ufsc.br/event/clube-de-leitura-dos-horrores-candyman/",
-      "description": "O projeto de extensão Clube de Leitura dos Horrores, vinculado ao Departamento de Artes da Universidade Federal de Santa Catarina (UFSC), segue as atividades do semestre 2026.2, reunindo mensalmente admiradores de histórias de horror, monstros, fantasmas e outras formas do insólito.\n\nNo dia 10 de dezembro, às 18h30, o grupo promove o debate sobre o romance “Candyman”, de Clive Barker. O encontro será realizado na sala 211/LEC, Bloco D do Centro de Comunicação e Expressão (CCE). Esta é uma atividade de extensão promovida pelo Departamento de Artes da UFSC, aberta à comunidade, gratuita e com emissão de certificados para as pessoas participantes.\n\nO Clube de Leitura dos Horrores é realizado pelo Grupo FantastiCatarina, em parceria com o Programa de Pós-Graduação em Literatura da UFSC. Os encontros são realizados uma vez por mês, de março a dezembro. A programação anual completa pode ser conferida no perfil do Instagram @fantasticatarina.",
-      "tags": [
-        "clube de leitura",
-        "projeto",
-        "centro de comunicação e expressão (cce)",
-        "clube de leitura dos horrores",
-        "fantasticatarina",
-        "universidade federal"
-      ],
-      "category": "outro",
-      "is_free": true,
-      "is_all_day": false
-    },
-    {
       "source_id": "agecom:299320",
       "name": "Mostra de Processo Artístico das Turmas de Violão",
       "start_date": "2026-12-10T22:30:00.000Z",
@@ -103,6 +80,31 @@
         "música popular brasileira"
       ],
       "category": "curso",
+      "is_free": null,
+      "is_all_day": false
+    },
+    {
+      "source_id": "agecom:299441",
+      "name": "4° Festival de Natação Mirim e Petiz",
+      "start_date": "2026-12-11T11:00:00.000Z",
+      "end_date": "2026-12-11T21:00:00.000Z",
+      "location": "Complexo Aquático",
+      "campus": "florianopolis",
+      "image_url": "",
+      "ticket_url": null,
+      "info_url": "https://noticias.ufsc.br/event/4-festival-de-natacao-mirim-e-petiz/",
+      "description": "O Núcleo de Apoio Científico à Natação realiza o 4° Festival de Natação Mirim e Petiz nos dias 11, 12 e 13 de dezembro, no Complexo Aquático do Centro de Desportos (CDS) da Universidade Federal de Santa Catarina (UFSC). As atividades acontecem a partir das 8h, com encerramento às 18h e intervalos das 12h30 às 14h30.\n\nO evento será organizado pela Federação Aquática de Santa Catarina (FASC) e contará com aproximadamente 24 equipes e 434 atletas, além da participação de técnicos, dirigentes e demais integrantes das delegações.\n\nA competição é destinada a jovens nadadores das categorias Mirim 1 (9 anos), Mirim 2 (10 anos), Petiz 1 (11 anos) e Petiz 2 (12 anos). A programação tem como objetivo incentivar a prática do esporte, promoter intercâmbio esportivo entre as equipes e contribuir para a formação e o desenvolvimento de jovens atletas catarinenses.\n\nProgramação:\n\nSexta-feira – 11/12\n\nPeríodo matutino: aquecimento às 8h e início das provas às 9h.\n\nPeríodo vespertino: aquecimento às 14h30 e início das provas às 15h30.\n\nSábado – 12/12\n\nPeríodo matutino: aquecimento às 8h e início das provas às 9h.\n\nPeríodo vespertino: aquecimento às 14h30 e início das provas às 15h30.\n\nDomingo – 13/12\n\nPeríodo matutino: aquecimento às 8h e início das provas às 9h.\n\nPara mais informações, acesse o site da Federação.",
+      "tags": [
+        "esportes",
+        "festival",
+        "centro de desportos (cds)",
+        "fasc",
+        "federação aquática de santa catarina",
+        "festival de natação",
+        "natação mirim",
+        "natação petiz"
+      ],
+      "category": "cultura",
       "is_free": null,
       "is_all_day": false
     },
