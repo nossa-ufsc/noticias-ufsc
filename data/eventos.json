@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-12T18:13:03.251Z",
+  "geradoEm": "2026-12-13T09:13:04.246Z",
   "fontes": [
     {
       "fonte": "agecom",
@@ -7,11 +7,11 @@
       "modo": "arquivo",
       "completa": false,
       "erro": null,
-      "ultimoSucesso": "2026-12-12T18:13:03.251Z",
+      "ultimoSucesso": "2026-12-13T09:13:04.246Z",
       "totalNoFeed": 51,
-      "selecionados": 5,
+      "selecionados": 4,
       "ignorados": {
-        "ja-passou": 46
+        "ja-passou": 47
       },
       "erros": []
     },
@@ -21,7 +21,7 @@
       "modo": "arquivo",
       "completa": false,
       "erro": null,
-      "ultimoSucesso": "2026-12-12T18:13:03.251Z",
+      "ultimoSucesso": "2026-12-13T09:13:04.246Z",
       "totalNoFeed": 15,
       "selecionados": 1,
       "ignorados": {
@@ -31,31 +31,6 @@
     }
   ],
   "eventos": [
-    {
-      "source_id": "agecom:299441",
-      "name": "4° Festival de Natação Mirim e Petiz",
-      "start_date": "2026-12-11T11:00:00.000Z",
-      "end_date": "2026-12-11T21:00:00.000Z",
-      "location": "Complexo Aquático",
-      "campus": "florianopolis",
-      "image_url": "",
-      "ticket_url": null,
-      "info_url": "https://noticias.ufsc.br/event/4-festival-de-natacao-mirim-e-petiz/",
-      "description": "O Núcleo de Apoio Científico à Natação realiza o 4° Festival de Natação Mirim e Petiz nos dias 11, 12 e 13 de dezembro, no Complexo Aquático do Centro de Desportos (CDS) da Universidade Federal de Santa Catarina (UFSC). As atividades acontecem a partir das 8h, com encerramento às 18h e intervalos das 12h30 às 14h30.\n\nO evento será organizado pela Federação Aquática de Santa Catarina (FASC) e contará com aproximadamente 24 equipes e 434 atletas, além da participação de técnicos, dirigentes e demais integrantes das delegações.\n\nA competição é destinada a jovens nadadores das categorias Mirim 1 (9 anos), Mirim 2 (10 anos), Petiz 1 (11 anos) e Petiz 2 (12 anos). A programação tem como objetivo incentivar a prática do esporte, promoter intercâmbio esportivo entre as equipes e contribuir para a formação e o desenvolvimento de jovens atletas catarinenses.\n\nProgramação:\n\nSexta-feira – 11/12\n\nPeríodo matutino: aquecimento às 8h e início das provas às 9h.\n\nPeríodo vespertino: aquecimento às 14h30 e início das provas às 15h30.\n\nSábado – 12/12\n\nPeríodo matutino: aquecimento às 8h e início das provas às 9h.\n\nPeríodo vespertino: aquecimento às 14h30 e início das provas às 15h30.\n\nDomingo – 13/12\n\nPeríodo matutino: aquecimento às 8h e início das provas às 9h.\n\nPara mais informações, acesse o site da Federação.",
-      "tags": [
-        "esportes",
-        "festival",
-        "centro de desportos (cds)",
-        "fasc",
-        "federação aquática de santa catarina",
-        "festival de natação",
-        "natação mirim",
-        "natação petiz"
-      ],
-      "category": "cultura",
-      "is_free": null,
-      "is_all_day": false
-    },
     {
       "source_id": "agecom:298556",
       "name": "Workshop: Complexidade da água, vida e mudanças climáticas",
