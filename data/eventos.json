@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-14T09:13:03.767Z",
+  "geradoEm": "2026-12-14T18:13:03.511Z",
   "fontes": [
     {
       "fonte": "agecom",
@@ -7,11 +7,11 @@
       "modo": "arquivo",
       "completa": false,
       "erro": null,
-      "ultimoSucesso": "2026-12-14T09:13:03.767Z",
-      "totalNoFeed": 76,
+      "ultimoSucesso": "2026-12-14T18:13:03.511Z",
+      "totalNoFeed": 51,
       "selecionados": 4,
       "ignorados": {
-        "ja-passou": 72
+        "ja-passou": 47
       },
       "erros": []
     },
@@ -21,7 +21,7 @@
       "modo": "arquivo",
       "completa": false,
       "erro": null,
-      "ultimoSucesso": "2026-12-14T09:13:03.767Z",
+      "ultimoSucesso": "2026-12-14T18:13:03.511Z",
       "totalNoFeed": 15,
       "selecionados": 1,
       "ignorados": {
@@ -31,29 +31,6 @@
     }
   ],
   "eventos": [
-    {
-      "source_id": "agecom:298556",
-      "name": "Workshop: Complexidade da água, vida e mudanças climáticas",
-      "start_date": "2026-12-11T15:00:00.000Z",
-      "end_date": "2026-12-13T15:00:00.000Z",
-      "location": "UFSC - campus Araranguá",
-      "campus": "ararangua",
-      "image_url": "https://noticias.ufsc.br/files/2026/11/Evnto-Ararangu%C3%A1-1024x582.png",
-      "ticket_url": null,
-      "info_url": "https://noticias.ufsc.br/event/workshop-complexidade-da-agua-vida-e-mudancas-climaticas/",
-      "description": "O campus Araranguá da Universidade Federal de Santa Catarina (UFSC) sediará a 16ª edição do Workshop in Complexity of Water, Life and Climate Changes de 11 a 13 de dezembro de 2026. As inscrições estão abertas até 20 de novembro neste link.\n\nO evento tem como objetivo promover o intercâmbio científico, conectando estudos sobre água, matéria mole e sistemas biológicos aos desafios ambientais e climáticos contemporâneos. O tema desta edição será “Materiais Sustentáveis ​​para a Resiliência Climática”. Serão abordados a simulação molecular, os estudos teóricos e a caracterização avançada de sistemas aquosos e materiais nanoestruturados, além de temas como qualidade ambiental, resiliência climática e segurança hídrica e alimentar.\n\nA programação contará com palestras, apresentações de trabalhos científicos, sessões de pôsteres e mesa-redonda, reunindo pesquisadores, estudantes e profissionais das áreas de Física, Química, Ciência dos Materiais, Biologia e Ciências Ambientais.\n\nPara se inscrever, acesse aqui.\n\nMais informações na página do evento.",
-      "tags": [
-        "workshop",
-        "água",
-        "campus de araranguá",
-        "mudanças climáticas",
-        "resiliência climática",
-        "workshop in complexity of water life and climate changes"
-      ],
-      "category": "curso",
-      "is_free": null,
-      "is_all_day": false
-    },
     {
       "source_id": "agecom:298628",
       "name": "Exposição coletiva 11ª Mostra LápisLab",
@@ -111,6 +88,30 @@
         "colação de grau"
       ],
       "category": "academico",
+      "is_free": true,
+      "is_all_day": false
+    },
+    {
+      "source_id": "agecom:299519",
+      "name": "Cineclube África no Cinema: A mãe de todas as mentiras",
+      "start_date": "2026-12-18T23:00:00.000Z",
+      "end_date": "2026-12-19T01:30:00.000Z",
+      "location": "Museu da Imagem e do Som de Santa Catarina (MIS), no Centro Integrado de Cultura (CIC)",
+      "campus": "florianopolis",
+      "image_url": "https://noticias.ufsc.br/files/2026/12/Cartaz-Africa-no-cinema-102026-1-768x1086.jpg",
+      "ticket_url": null,
+      "info_url": "https://noticias.ufsc.br/event/cineclube-africa-no-cinema-a-mae-de-todas-as-mentiras/",
+      "description": "O Cineclube África no Cinema, do Laboratório de Estudos em História da África (Lehaf) da Universidade Federal de Santa Catarina (UFSC), realiza a exibição do filme La mère de tous les mensonges (A mãe de todas as mentiras, em português). A programação será realizada na Sala Multimídia do Museu da Imagem e do Som de Santa Catarina (MIS), no Centro Integrado de Cultura (CIC), em Florianópolis, nesta sexta-feira, 18 de dezembro, às 20h, com entrada gratuita.\n\nO filme retrata a história da cineasta marroquina Asmae El Moudir, que, em um cenário feito à mão que recria seu bairro em Casablanca, conta com a ajuda de familiares e amigos para desvendar os mistérios perturbadores de sua infância. Ali, ela começa a desvendar as camadas de decepção e esquecimento intencional que moldaram sua vida. Após a exibição, a equipe que conduz o projeto realiza uma roda de conversa sobre o filme e temas correlatos.\n\nO Cineclube África no Cinema tem por objetivo geral a promoção da cultura cinematográfica com ênfase em filmes de diretores africanos, com produção africana e com filmagens em África. Visa divulgar a riqueza artística e cultural do continente através da exibição de filmes e da promoção de conversas e debates sobre a produção cinematográfica africana e também sobre as representações da África no cinema. Os encontros são mensais e abertos ao público.\n\nO cineclube tem curadoria do pesquisador Alex Brandão, do Lehaf/UFSC, laboratório coordenado pelo professor Sílvio Marcus de Souza Correa. O cineclube tem apoio institucional da Aliança Francesa de Florianópolis, da Fundação Catarinense de Cultura (FCC), por meio do Museu da Imagem e do Som de Santa Catarina (MIS/SC), e da Secretaria de Cultura e Arte da UFSC (Secarte), com o apoio da bolsista Nadia Marcia Dalla Brida.\n\nÉ possível obter certificado de participação nas atividades de extensão do projeto África no Cinema. Para isso, os interessados devem assinar a lista de participação durante as sessões do semestre.\n\nServiço\n\nFilme: La mère de tous les mensonges\n\nDireção: Asmae El Moudir\n\nPaís: Marrocos\n\nAno: 2023\n\nGênero: Documentário\n\nDuração: 1h23min\n\nData: 18/12/2026\n\nHorário da sessão: 20h\n\nLocal: Sala Multimídia do MIS, no CIC, em Florianópolis\n\nGratuito\n\nMais informações: Instagram @africanocinema",
+      "tags": [
+        "cinema",
+        "filme",
+        "centro integrado de cultura (cic)",
+        "cfh",
+        "cineclube áfrica no cinema",
+        "cinema africano",
+        "laboratório de estudos em história da áfrica (lehaf)"
+      ],
+      "category": "cultura",
       "is_free": true,
       "is_all_day": false
     },
