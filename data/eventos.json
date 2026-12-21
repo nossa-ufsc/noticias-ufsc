@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-21T09:13:04.287Z",
+  "geradoEm": "2026-12-21T18:13:04.311Z",
   "fontes": [
     {
       "fonte": "agecom",
@@ -7,11 +7,11 @@
       "modo": "arquivo",
       "completa": false,
       "erro": null,
-      "ultimoSucesso": "2026-12-21T09:13:04.287Z",
+      "ultimoSucesso": "2026-12-21T18:13:04.311Z",
       "totalNoFeed": 50,
-      "selecionados": 1,
+      "selecionados": 2,
       "ignorados": {
-        "ja-passou": 49
+        "ja-passou": 48
       },
       "erros": []
     },
@@ -21,7 +21,7 @@
       "modo": "arquivo",
       "completa": false,
       "erro": null,
-      "ultimoSucesso": "2026-12-21T09:13:04.287Z",
+      "ultimoSucesso": "2026-12-21T18:13:04.311Z",
       "totalNoFeed": 15,
       "selecionados": 0,
       "ignorados": {
@@ -47,6 +47,29 @@
         "biblioteca universitária (bu)"
       ],
       "category": "cultura",
+      "is_free": true,
+      "is_all_day": true
+    },
+    {
+      "source_id": "agecom:299716",
+      "name": "Encontro de Física e Astronomia",
+      "start_date": "2027-03-15T03:00:00.000Z",
+      "end_date": "2027-03-16T02:59:59.000Z",
+      "location": "Auditório do Espaço Físico Integrado (EFI)",
+      "campus": "florianopolis",
+      "image_url": "",
+      "ticket_url": "https://docs.google.com/forms/d/e/1FAIpQLSemzGP7UPwD2N6i4eoPFfTv21RFZc2IIE9rkL1EOYhuWSRAjg/viewform",
+      "info_url": "https://noticias.ufsc.br/event/encontro-de-fisica-e-astronomia/",
+      "description": "O XIII Encontro de Física e Astronomia (XIII EFA) ocorre de 15 a 19 de março no auditório do Espaço Físico Integrado (EFI) da Universidade Federal de Santa Catarina (UFSC), no Campus Trindade, em Florianópolis. O evento é gratuito, e os interessados em participar como ouvintes ou apresentar trabalhos podem se inscrever pelo formulário on-line.\n\nRealizado desde 2013 pelo Programa de Pós-Graduação em Física da UFSC (PPGFSC), o evento tem como objetivo promover a troca de conhecimentos, a divulgação de pesquisas científicas e a integração entre estudantes de graduação e pós-graduação, professores e pesquisadores de diferentes instituições de ensino e pesquisa.\n\nNesta edição, serão realizadas oito palestras, três minicursos e uma mesa-redonda, abordando diferentes áreas e temáticas, como Astronomia e Astrofísica, Física Nuclear e de Hádrons, Física de Partículas e Campos, Física da Matéria Condensada, Física Computacional, Física Estatística, Óptica e Informação Quântica, além de discussões sobre Ciência e Sociedade.\n\nAté 1º de fevereiro, os estudantes também poderão submeter trabalhos para apresentação nas sessões de pôsteres ou seminários (apresentações orais).\n\nMais informações sobre programação, palestrantes, minicursos e inscrições estão disponíveis no site encontro-pgfsc.ufsc.br/2027 ou pelo e-mail encontro.ppgfsc@contato.ufsc.br.",
+      "tags": [
+        "minicurso",
+        "palestra",
+        "seminário",
+        "cfm",
+        "física",
+        "programa de pós-graduação em física"
+      ],
+      "category": "curso",
       "is_free": true,
       "is_all_day": true
     }
