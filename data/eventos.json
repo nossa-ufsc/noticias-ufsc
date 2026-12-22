@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-21T18:13:04.311Z",
+  "geradoEm": "2026-12-22T09:13:04.978Z",
   "fontes": [
     {
       "fonte": "agecom",
@@ -7,11 +7,11 @@
       "modo": "arquivo",
       "completa": false,
       "erro": null,
-      "ultimoSucesso": "2026-12-21T18:13:04.311Z",
+      "ultimoSucesso": "2026-12-22T09:13:04.978Z",
       "totalNoFeed": 50,
-      "selecionados": 2,
+      "selecionados": 1,
       "ignorados": {
-        "ja-passou": 48
+        "ja-passou": 49
       },
       "erros": []
     },
@@ -21,7 +21,7 @@
       "modo": "arquivo",
       "completa": false,
       "erro": null,
-      "ultimoSucesso": "2026-12-21T18:13:04.311Z",
+      "ultimoSucesso": "2026-12-22T09:13:04.978Z",
       "totalNoFeed": 15,
       "selecionados": 0,
       "ignorados": {
@@ -31,25 +31,6 @@
     }
   ],
   "eventos": [
-    {
-      "source_id": "agecom:298629",
-      "name": "Exposição coletiva ‘Entre o Corpo e o Traço – Modelo Vivo Floripa’",
-      "start_date": "2026-12-20T03:00:00.000Z",
-      "end_date": "2026-12-21T02:59:59.000Z",
-      "location": "Espaço Expositivo Salão Circulação da Biblioteca Central da UFSC",
-      "campus": "florianopolis",
-      "image_url": "https://noticias.ufsc.br/files/2026/11/portal-entre-tra%C3%A7o-e-corpo.png",
-      "ticket_url": null,
-      "info_url": "https://noticias.ufsc.br/event/exposicao-coletiva-entre-o-corpo-e-o-traco-modelo-vivo-floripa/",
-      "description": "A Biblioteca Central da Universidade Federal de Santa Catarina recebe a exposição coletiva Entre o Corpo e o Traço – Modelo Vivo Floripa, que reúne trabalhos de artistas integrantes do coletivo Modelo Vivo Floripa (MVF). A mostra será apresentada no Espaço Expositivo Salão Circulação e é aberta gratuitamente à comunidade, de segunda a sexta-feira, das 7h30 às 22h. A partir de 14 de janeiro de 2027 ocorre das 7h às 13h.\n\nA exposição tem como objetivo valorizar a produção artística dos integrantes do grupo, que conta com aproximadamente 350 participantes. As obras foram desenvolvidas tanto durante os encontros de desenho com modelo vivo quanto nas práticas artísticas individuais de seus integrantes. A diversidade de experiências e trajetórias está presente na seleção de trabalhos, que contempla desde pequenos croquis produzidos por pessoas que encontram no desenho uma forma de expressão e lazer até produções digitais profissionais voltadas à indústria de videogames. Diferentes técnicas, estilos e linguagens artísticas compõem a mostra.\n\nCom mais de dez anos de atuação em Florianópolis, o coletivo Modelo Vivo Floripa é uma referência no cenário das artes visuais da região. Os encontros semanais, realizados na região central da Ilha de Santa Catarina, são espaços dedicados à prática do desenho de observação, à troca de experiências e à convivência entre artistas com diferentes níveis de conhecimento. Além de contribuir para o aprimoramento técnico, o desenho de modelo vivo estimula habilidades de observação, representação e expressão artística. O coletivo busca manter essa prática acessível e democrática, incentivando a participação de pessoas interessadas em conhecer e desenvolver suas habilidades no desenho.\n\nA exposição também pretende aproximar o público do trabalho desenvolvido pelo grupo e despertar o interesse de novos participantes.\n\nMais informações pelo Portal BU ou @modelo.vivo.floripa",
-      "tags": [
-        "exposição",
-        "biblioteca universitária (bu)"
-      ],
-      "category": "cultura",
-      "is_free": true,
-      "is_all_day": true
-    },
     {
       "source_id": "agecom:299716",
       "name": "Encontro de Física e Astronomia",
